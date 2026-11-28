@@ -2,11 +2,11 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 3537396
+      "saldo": 3706828
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 526218
+      "saldo": 520393
     },
     {
       "faixa": "91–180 dias",
@@ -21,13 +21,13 @@
       "saldo": 13117
     }
   ],
-  "generated_at": "2026-11-28T06:54:31.493698",
+  "generated_at": "2026-11-28T14:43:17.698287",
   "kpis": {
     "a_vencer_7d": 304735,
     "juros_pagos": 86153,
-    "total_aberto": 4200466,
-    "total_pago_periodo": 6187135,
-    "total_vencido": 663070
+    "total_aberto": 4364073,
+    "total_pago_periodo": 6204218,
+    "total_vencido": 657245
   },
   "ok": true,
   "periodo_pagamentos": {
@@ -114,14 +114,14 @@
       "total_aberto": 940406
     },
     {
+      "fornecedor": "AMAZON ACO INDUSTRIA E COMERCIO LTDA.",
+      "titulos": 13,
+      "total_aberto": 750443
+    },
+    {
       "fornecedor": "STEEL BR AMAZONIA FABRICACAO DE PRODUTOS TREFILADOS DE METAL LTDA",
       "titulos": 7,
       "total_aberto": 681537
-    },
-    {
-      "fornecedor": "AMAZON ACO INDUSTRIA E COMERCIO LTDA.",
-      "titulos": 10,
-      "total_aberto": 592439
     },
     {
       "fornecedor": "CIPALAM IND. COM. DE LAMINADOS LTDA",

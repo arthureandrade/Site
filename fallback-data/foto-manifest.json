@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "cursor": 5226,
+  "cursor": 5708,
   "fotos": {
     "1": {
       "source_url": "http://vendas.galpaodoaco.com/api/fotos/1.jpg?v=1774719969820327200",
@@ -41972,11 +41972,23 @@
       "last_modified": "Sat, 21 Nov 2026 12:15:32 GMT",
       "version": "d48d63db30a5829e"
     },
+    "14603": {
+      "source_url": "http://vendas.galpaodoaco.com/api/fotos/14603.jpg?v=1794958834000000000",
+      "etag": "\"1794958834.0-217714-2350850114\"",
+      "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
+      "version": "5af692741880b618"
+    },
     "14604": {
       "source_url": "http://vendas.galpaodoaco.com/api/fotos/14604.jpg?v=1794958834000000000",
       "etag": "\"1794958834.0-202701-2351177795\"",
       "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
       "version": "104fdd30c6e1224f"
+    },
+    "14607": {
+      "source_url": "http://vendas.galpaodoaco.com/api/fotos/14607.jpg?v=1795873075166000000",
+      "etag": "\"1795873075.166-104242-2352160838\"",
+      "last_modified": "Sat, 28 Nov 2026 13:37:55 GMT",
+      "version": "cebd3de727f1e23e"
     },
     "14608": {
       "source_url": "http://vendas.galpaodoaco.com/api/fotos/14608.jpg?v=1795271542980000000",
@@ -41990,9 +42002,39 @@
       "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
       "version": "104fdd30c6e1224f"
     },
+    "14611": {
+      "source_url": "http://vendas.galpaodoaco.com/api/fotos/14611.jpg?v=1794958834000000000",
+      "etag": "\"1794958834.0-217714-2350587969\"",
+      "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
+      "version": "5af692741880b618"
+    },
+    "14613": {
+      "source_url": "http://vendas.galpaodoaco.com/api/fotos/14613.jpg?v=1794958834000000000",
+      "etag": "\"1794958834.0-217714-2351243331\"",
+      "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
+      "version": "5af692741880b618"
+    },
     "14617": {
       "source_url": "http://vendas.galpaodoaco.com/api/fotos/14617.jpg?v=1794958834000000000",
       "etag": "\"1794958834.0-217714-2352554055\"",
+      "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
+      "version": "5af692741880b618"
+    },
+    "14619": {
+      "source_url": "http://vendas.galpaodoaco.com/api/fotos/14619.jpg?v=1794958834000000000",
+      "etag": "\"1794958834.0-217714-2353209417\"",
+      "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
+      "version": "5af692741880b618"
+    },
+    "14621": {
+      "source_url": "http://vendas.galpaodoaco.com/api/fotos/14621.jpg?v=1794958834000000000",
+      "etag": "\"1794958834.0-217714-2350981186\"",
+      "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
+      "version": "5af692741880b618"
+    },
+    "14623": {
+      "source_url": "http://vendas.galpaodoaco.com/api/fotos/14623.jpg?v=1794958834000000000",
+      "etag": "\"1794958834.0-217714-2351636548\"",
       "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
       "version": "5af692741880b618"
     },
@@ -42026,6 +42068,12 @@
       "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
       "version": "104fdd30c6e1224f"
     },
+    "14635": {
+      "source_url": "http://vendas.galpaodoaco.com/api/fotos/14635.jpg?v=1794958834000000000",
+      "etag": "\"1794958834.0-202701-2352685127\"",
+      "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
+      "version": "104fdd30c6e1224f"
+    },
     "14637": {
       "source_url": "http://vendas.galpaodoaco.com/api/fotos/14637.jpg?v=1794958834000000000",
       "etag": "\"1794958834.0-202701-2353340489\"",
@@ -42035,6 +42083,24 @@
     "14639": {
       "source_url": "http://vendas.galpaodoaco.com/api/fotos/14639.jpg?v=1794958834000000000",
       "etag": "\"1794958834.0-104242-2353995851\"",
+      "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
+      "version": "cebd3de727f1e23e"
+    },
+    "14641": {
+      "source_url": "http://vendas.galpaodoaco.com/api/fotos/14641.jpg?v=1794958834000000000",
+      "etag": "\"1794958834.0-104242-2351767620\"",
+      "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
+      "version": "cebd3de727f1e23e"
+    },
+    "14643": {
+      "source_url": "http://vendas.galpaodoaco.com/api/fotos/14643.jpg?v=1794958834000000000",
+      "etag": "\"1794958834.0-104242-2352422982\"",
+      "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
+      "version": "cebd3de727f1e23e"
+    },
+    "14645": {
+      "source_url": "http://vendas.galpaodoaco.com/api/fotos/14645.jpg?v=1794958834000000000",
+      "etag": "\"1794958834.0-104242-2353078344\"",
       "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
       "version": "cebd3de727f1e23e"
     },
@@ -42050,9 +42116,51 @@
       "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
       "version": "104fdd30c6e1224f"
     },
+    "14651": {
+      "source_url": "http://vendas.galpaodoaco.com/api/fotos/14651.jpg?v=1794958834000000000",
+      "etag": "\"1794958834.0-202701-2352160837\"",
+      "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
+      "version": "104fdd30c6e1224f"
+    },
+    "14653": {
+      "source_url": "http://vendas.galpaodoaco.com/api/fotos/14653.jpg?v=1794958834000000000",
+      "etag": "\"1794958834.0-202701-2352816199\"",
+      "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
+      "version": "104fdd30c6e1224f"
+    },
+    "14655": {
+      "source_url": "http://vendas.galpaodoaco.com/api/fotos/14655.jpg?v=1794958834000000000",
+      "etag": "\"1794958834.0-202701-2353471561\"",
+      "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
+      "version": "104fdd30c6e1224f"
+    },
+    "14657": {
+      "source_url": "http://vendas.galpaodoaco.com/api/fotos/14657.jpg?v=1794958834000000000",
+      "etag": "\"1794958834.0-253092-2354126923\"",
+      "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
+      "version": "9cf01dedf62c4a64"
+    },
+    "14659": {
+      "source_url": "http://vendas.galpaodoaco.com/api/fotos/14659.jpg?v=1794958834000000000",
+      "etag": "\"1794958834.0-253092-2354782285\"",
+      "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
+      "version": "9cf01dedf62c4a64"
+    },
     "14661": {
       "source_url": "http://vendas.galpaodoaco.com/api/fotos/14661.jpg?v=1794958834000000000",
       "etag": "\"1794958834.0-253092-2352554054\"",
+      "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
+      "version": "9cf01dedf62c4a64"
+    },
+    "14663": {
+      "source_url": "http://vendas.galpaodoaco.com/api/fotos/14663.jpg?v=1794958834000000000",
+      "etag": "\"1794958834.0-253092-2353209416\"",
+      "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
+      "version": "9cf01dedf62c4a64"
+    },
+    "14665": {
+      "source_url": "http://vendas.galpaodoaco.com/api/fotos/14665.jpg?v=1794958834000000000",
+      "etag": "\"1794958834.0-253092-2353864778\"",
       "last_modified": "Tue, 17 Nov 2026 23:40:34 GMT",
       "version": "9cf01dedf62c4a64"
     },
