@@ -1,65 +1,13 @@
 {
-  "generated_at": "2026-11-28T20:04:57.388013",
-  "kpis": {
-    "ticket_medio": 189.4537037037037,
-    "total_pedidos": 108,
-    "total_vendas": 20461,
-    "total_vendedores": 5
-  },
-  "lojas": [
-    {
-      "loja": "Loja 2",
-      "total_vendas": 10618
-    },
-    {
-      "loja": "Loja 1",
-      "total_vendas": 9822
-    },
-    {
-      "loja": "Loja 4",
-      "total_vendas": 21
-    }
-  ],
-  "ok": true,
+  "erro": "Sem dados disponíveis",
+  "generated_at": "2026-11-29T03:16:44.772514",
+  "ok": false,
   "periodo": {
     "ano_selecionado": 2026,
-    "data_ate": "2026-11-28",
-    "data_de": "2026-11-28",
+    "data_ate": "2026-11-29",
+    "data_de": "2026-11-29",
     "mes_selecionado": 13,
     "rotulo": "Hoje"
   },
-  "serie_diaria": [
-    {
-      "data": "2026-11-28",
-      "total_vendas": 20461
-    }
-  ],
-  "tipo": "vendas",
-  "top_vendedores": [
-    {
-      "pedidos": 24,
-      "total_vendas": 6918,
-      "vendedor": "Guilherme"
-    },
-    {
-      "pedidos": 40,
-      "total_vendas": 5440,
-      "vendedor": "Lucas"
-    },
-    {
-      "pedidos": 22,
-      "total_vendas": 3246,
-      "vendedor": "Rafael"
-    },
-    {
-      "pedidos": 13,
-      "total_vendas": 2601,
-      "vendedor": "Juan"
-    },
-    {
-      "pedidos": 13,
-      "total_vendas": 2256,
-      "vendedor": "Gabriel"
-    }
-  ]
+  "tipo": "vendas"
 }
