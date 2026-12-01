@@ -2,15 +2,15 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 3712440
+      "saldo": 3596095
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 509344
+      "saldo": 496075
     },
     {
       "faixa": "91–180 dias",
-      "saldo": 91974
+      "saldo": 90528
     },
     {
       "faixa": "61–90 dias",
@@ -18,91 +18,91 @@
     },
     {
       "faixa": "31–60 dias",
-      "saldo": 39466
+      "saldo": 40151
     }
   ],
-  "generated_at": "2026-11-30T10:39:47.183140",
+  "generated_at": "2026-12-01T01:10:25.366931",
   "kpis": {
-    "a_vencer_7d": 561138,
+    "a_vencer_7d": 531760,
     "juros_pagos": 71081,
-    "total_aberto": 4393539,
-    "total_pago_periodo": 5229165,
-    "total_vencido": 681099
+    "total_aberto": 4263164,
+    "total_pago_periodo": 5360864,
+    "total_vencido": 667069
   },
   "ok": true,
   "periodo_pagamentos": {
-    "data_ate": "2026-11-30",
-    "data_de": "2026-10-31"
+    "data_ate": "2026-12-01",
+    "data_de": "2026-11-01"
   },
   "proximos_vencimentos": [
     {
-      "dias_atraso": 180,
-      "fornecedor": "M E B TRANSPORTES LTDA",
-      "loja": "Loja 1",
-      "saldo": 1446,
-      "vencimento": "2026-06-03T00:00:00"
-    },
-    {
-      "dias_atraso": 177,
+      "dias_atraso": 178,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 1",
       "saldo": 653,
       "vencimento": "2026-06-06T00:00:00"
     },
     {
-      "dias_atraso": 177,
+      "dias_atraso": 178,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 2",
       "saldo": 1552,
       "vencimento": "2026-06-06T00:00:00"
     },
     {
-      "dias_atraso": 173,
+      "dias_atraso": 174,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 1",
       "saldo": 6053,
       "vencimento": "2026-06-10T00:00:00"
     },
     {
-      "dias_atraso": 173,
+      "dias_atraso": 174,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 2",
       "saldo": 6955,
       "vencimento": "2026-06-10T00:00:00"
     },
     {
-      "dias_atraso": 173,
+      "dias_atraso": 174,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 2",
       "saldo": 768,
       "vencimento": "2026-06-10T00:00:00"
     },
     {
-      "dias_atraso": 172,
+      "dias_atraso": 173,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 1",
       "saldo": 265,
       "vencimento": "2026-06-11T00:00:00"
     },
     {
-      "dias_atraso": 171,
+      "dias_atraso": 172,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 1",
       "saldo": 979,
       "vencimento": "2026-06-12T00:00:00"
     },
     {
-      "dias_atraso": 165,
+      "dias_atraso": 166,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 1",
       "saldo": 2760,
       "vencimento": "2026-06-18T00:00:00"
     },
     {
-      "dias_atraso": 164,
+      "dias_atraso": 165,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 1",
       "saldo": 1100,
+      "vencimento": "2026-06-19T00:00:00"
+    },
+    {
+      "dias_atraso": 165,
+      "fornecedor": "M E B TRANSPORTES LTDA",
+      "loja": "Loja 2",
+      "saldo": 1369,
       "vencimento": "2026-06-19T00:00:00"
     }
   ],
@@ -141,12 +141,7 @@
     {
       "fornecedor": "M E B TRANSPORTES LTDA",
       "titulos": 69,
-      "total_aberto": 147886
-    },
-    {
-      "fornecedor": "G.A. GESTAO EMPRESARIAL LTDA",
-      "titulos": 1,
-      "total_aberto": 131700
+      "total_aberto": 149213
     },
     {
       "fornecedor": "METALURGICA RAMASSOL LTDA",
@@ -157,6 +152,11 @@
       "fornecedor": "SIDERÚRGICA NORTE BRASIL S.A.",
       "titulos": 2,
       "total_aberto": 111693
+    },
+    {
+      "fornecedor": "CIPALAM INDUSTRIA E COMERCIO DE LAMINADOS LTDA",
+      "titulos": 7,
+      "total_aberto": 104422
     }
   ]
 }

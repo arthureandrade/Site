@@ -2,104 +2,104 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 538686.22
+      "saldo": 545299.59
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 280072.33999999997
+      "saldo": 289008.68
     },
     {
       "faixa": "91–180 dias",
-      "saldo": 182642.54
+      "saldo": 182824.78
     },
     {
       "faixa": "180+ dias",
-      "saldo": 147241.01
+      "saldo": 147303.45
     },
     {
       "faixa": "61–90 dias",
-      "saldo": 131581.81
+      "saldo": 131710.6
     },
     {
       "faixa": "31–60 dias",
-      "saldo": 22598.48
+      "saldo": 22426.94
     }
   ],
-  "generated_at": "2026-11-30T10:39:46.390798",
+  "generated_at": "2026-12-01T01:10:24.744029",
   "kpis": {
-    "clientes_atraso": 68,
-    "total_aberto": 1302822.4,
-    "total_atraso": 764136.18,
-    "total_vencer": 538686.22
+    "clientes_atraso": 70,
+    "total_aberto": 1318574.04,
+    "total_atraso": 773274.45,
+    "total_vencer": 545299.5900000001
   },
   "ok": true,
   "proximos_vencimentos": [
     {
       "cliente": "MIGUEL (SILOALDO)",
-      "dias_atraso": 4,
+      "dias_atraso": 5,
       "loja": "Loja 2",
-      "saldo": 677.7,
+      "saldo": 678.38,
       "vencimento": "2026-11-26T00:00:00"
     },
     {
       "cliente": "RUBENS BENICIO DE CARVALHO",
-      "dias_atraso": 3,
+      "dias_atraso": 4,
       "loja": "Loja 2",
-      "saldo": 1100,
+      "saldo": 1104.4,
       "vencimento": "2026-11-27T00:00:00"
     },
     {
       "cliente": "MIGUEL (SILOALDO)",
-      "dias_atraso": 3,
+      "dias_atraso": 4,
       "loja": "Loja 2",
-      "saldo": 272,
+      "saldo": 273.09,
       "vencimento": "2026-11-27T00:00:00"
     },
     {
       "cliente": "M & B TRANSPPORTE LTDA    TRANS AMIGOS",
-      "dias_atraso": 3,
+      "dias_atraso": 4,
       "loja": "Loja 1",
-      "saldo": 4225,
+      "saldo": 4241.9,
       "vencimento": "2026-11-27T00:00:00"
     },
     {
       "cliente": "M & B TRANSPPORTE LTDA    TRANS AMIGOS",
-      "dias_atraso": 3,
+      "dias_atraso": 4,
       "loja": "Loja 1",
-      "saldo": 3620,
+      "saldo": 3634.48,
       "vencimento": "2026-11-27T00:00:00"
     },
     {
       "cliente": "RORAIMA ELETRICA COMERCIO DE MATERIAL DE CONTRUCAO",
-      "dias_atraso": 3,
+      "dias_atraso": 4,
       "loja": "Loja 1",
-      "saldo": 896,
+      "saldo": 899.58,
       "vencimento": "2026-11-27T00:00:00"
+    },
+    {
+      "cliente": "M & B TRANSPPORTE LTDA    TRANS AMIGOS",
+      "dias_atraso": 2,
+      "loja": "Loja 1",
+      "saldo": 55.94,
+      "vencimento": "2026-11-29T00:00:00"
+    },
+    {
+      "cliente": "M & B TRANSPPORTE LTDA    TRANS AMIGOS",
+      "dias_atraso": 2,
+      "loja": "Loja 1",
+      "saldo": 1019.03,
+      "vencimento": "2026-11-29T00:00:00"
     },
     {
       "cliente": "WAGNER FRANKLIN ALVES DA SILVA 00948242400",
-      "dias_atraso": 1,
+      "dias_atraso": 2,
       "loja": "Loja 2",
-      "saldo": 1146,
-      "vencimento": "2026-11-29T00:00:00"
-    },
-    {
-      "cliente": "M & B TRANSPPORTE LTDA    TRANS AMIGOS",
-      "dias_atraso": 1,
-      "loja": "Loja 1",
-      "saldo": 55.83,
-      "vencimento": "2026-11-29T00:00:00"
-    },
-    {
-      "cliente": "M & B TRANSPPORTE LTDA    TRANS AMIGOS",
-      "dias_atraso": 1,
-      "loja": "Loja 1",
-      "saldo": 1017,
+      "saldo": 1148.29,
       "vencimento": "2026-11-29T00:00:00"
     },
     {
       "cliente": "RORAIMA ELETRICA COMERCIO DE MATERIAL DE CONTRUCAO",
-      "dias_atraso": 0,
+      "dias_atraso": 1,
       "loja": "Loja 1",
       "saldo": 3400,
       "vencimento": "2026-11-30T00:00:00"
@@ -109,63 +109,63 @@
   "top_clientes": [
     {
       "cliente": "CONSTRUTORA PORTO S.A.",
-      "maior_atraso": 22,
+      "maior_atraso": 23,
       "titulos": 16,
-      "total_atraso": 116084.23999999999
+      "total_atraso": 116685.81
     },
     {
       "cliente": "E D S CONSTRUCOES E IMOBILIARIA LTDA",
-      "maior_atraso": 17,
+      "maior_atraso": 18,
       "titulos": 2,
-      "total_atraso": 100694.33
+      "total_atraso": 100727.03
     },
     {
       "cliente": "M & B TRANSPPORTE LTDA    TRANS AMIGOS",
-      "maior_atraso": 126,
+      "maior_atraso": 127,
       "titulos": 16,
-      "total_atraso": 84107
+      "total_atraso": 84210.5
     },
     {
       "cliente": "CAPITAL CONSTRUCAO, INDUSTRIA, SERVICOS E COMERCIO LTDA",
-      "maior_atraso": 146,
+      "maior_atraso": 147,
       "titulos": 1,
-      "total_atraso": 77297.7
+      "total_atraso": 77365.15
     },
     {
       "cliente": "FABIO RAIOL FEITOSA",
-      "maior_atraso": 95,
+      "maior_atraso": 96,
       "titulos": 5,
-      "total_atraso": 50864.72
+      "total_atraso": 50912.94
     },
     {
       "cliente": "M C A CONSTRUTORA EIRELLI",
-      "maior_atraso": 633,
+      "maior_atraso": 634,
       "titulos": 7,
-      "total_atraso": 39794.95
+      "total_atraso": 39796.21
     },
     {
       "cliente": "CONSPRO CONSTRUCOES LTDA",
-      "maior_atraso": 44,
+      "maior_atraso": 45,
       "titulos": 8,
-      "total_atraso": 28219.57
+      "total_atraso": 28358.739999999998
     },
     {
       "cliente": "YURY NEGREIRO SANTANA",
-      "maior_atraso": 129,
+      "maior_atraso": 130,
       "titulos": 4,
-      "total_atraso": 24314.9
+      "total_atraso": 24374.79
     },
     {
       "cliente": "JOSE ALVES DE MORAIS",
-      "maior_atraso": 184,
+      "maior_atraso": 185,
       "titulos": 3,
-      "total_atraso": 23945.8
+      "total_atraso": 23966.7
     },
     {
       "cliente": "FABIANO CANTAL DE SOUZA",
-      "maior_atraso": 915,
+      "maior_atraso": 916,
       "titulos": 16,
-      "total_atraso": 23250.85
+      "total_atraso": 23263.16
     }
   ]
 }
