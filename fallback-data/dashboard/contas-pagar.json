@@ -2,104 +2,104 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 3596095
+      "saldo": 3653100
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 496075
+      "saldo": 469952
     },
     {
       "faixa": "91–180 dias",
-      "saldo": 90528
-    },
-    {
-      "faixa": "61–90 dias",
-      "saldo": 40315
+      "saldo": 91528
     },
     {
       "faixa": "31–60 dias",
-      "saldo": 40151
+      "saldo": 44016
+    },
+    {
+      "faixa": "61–90 dias",
+      "saldo": 39315
     }
   ],
-  "generated_at": "2026-12-01T01:10:25.366931",
+  "generated_at": "2026-12-03T17:02:25.771632",
   "kpis": {
-    "a_vencer_7d": 531760,
-    "juros_pagos": 71081,
-    "total_aberto": 4263164,
-    "total_pago_periodo": 5360864,
-    "total_vencido": 667069
+    "a_vencer_7d": 706524,
+    "juros_pagos": 86153,
+    "total_aberto": 4297911,
+    "total_pago_periodo": 6209937,
+    "total_vencido": 644811
   },
   "ok": true,
   "periodo_pagamentos": {
-    "data_ate": "2026-12-01",
-    "data_de": "2026-11-01"
+    "data_ate": "2026-12-03",
+    "data_de": "2026-11-03"
   },
   "proximos_vencimentos": [
     {
-      "dias_atraso": 178,
+      "dias_atraso": 180,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 1",
       "saldo": 653,
       "vencimento": "2026-06-06T00:00:00"
     },
     {
-      "dias_atraso": 178,
+      "dias_atraso": 180,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 2",
       "saldo": 1552,
       "vencimento": "2026-06-06T00:00:00"
     },
     {
-      "dias_atraso": 174,
+      "dias_atraso": 176,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 1",
       "saldo": 6053,
       "vencimento": "2026-06-10T00:00:00"
     },
     {
-      "dias_atraso": 174,
+      "dias_atraso": 176,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 2",
       "saldo": 6955,
       "vencimento": "2026-06-10T00:00:00"
     },
     {
-      "dias_atraso": 174,
+      "dias_atraso": 176,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 2",
       "saldo": 768,
       "vencimento": "2026-06-10T00:00:00"
     },
     {
-      "dias_atraso": 173,
+      "dias_atraso": 175,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 1",
       "saldo": 265,
       "vencimento": "2026-06-11T00:00:00"
     },
     {
-      "dias_atraso": 172,
+      "dias_atraso": 174,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 1",
       "saldo": 979,
       "vencimento": "2026-06-12T00:00:00"
     },
     {
-      "dias_atraso": 166,
+      "dias_atraso": 168,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 1",
       "saldo": 2760,
       "vencimento": "2026-06-18T00:00:00"
     },
     {
-      "dias_atraso": 165,
+      "dias_atraso": 167,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 1",
       "saldo": 1100,
       "vencimento": "2026-06-19T00:00:00"
     },
     {
-      "dias_atraso": 165,
+      "dias_atraso": 167,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 2",
       "saldo": 1369,
@@ -125,8 +125,8 @@
     },
     {
       "fornecedor": "CIPALAM IND. COM. DE LAMINADOS LTDA",
-      "titulos": 7,
-      "total_aberto": 279370
+      "titulos": 6,
+      "total_aberto": 235252
     },
     {
       "fornecedor": "MAGGI ADMINISTRADORA DE CONSORCIOS LTDA",
@@ -134,29 +134,29 @@
       "total_aberto": 181896
     },
     {
-      "fornecedor": "ARCELORMITTAL BRASIL S.A.",
-      "titulos": 24,
-      "total_aberto": 150149
-    },
-    {
       "fornecedor": "M E B TRANSPORTES LTDA",
-      "titulos": 69,
-      "total_aberto": 149213
+      "titulos": 70,
+      "total_aberto": 149934
     },
     {
-      "fornecedor": "METALURGICA RAMASSOL LTDA",
-      "titulos": 10,
-      "total_aberto": 125048
+      "fornecedor": "G.A. GESTAO EMPRESARIAL LTDA",
+      "titulos": 1,
+      "total_aberto": 131700
     },
     {
-      "fornecedor": "SIDERÚRGICA NORTE BRASIL S.A.",
-      "titulos": 2,
-      "total_aberto": 111693
+      "fornecedor": "ARCELORMITTAL BRASIL S.A.",
+      "titulos": 21,
+      "total_aberto": 126296
     },
     {
       "fornecedor": "CIPALAM INDUSTRIA E COMERCIO DE LAMINADOS LTDA",
+      "titulos": 6,
+      "total_aberto": 92700
+    },
+    {
+      "fornecedor": "METALURGICA RAMASSOL LTDA",
       "titulos": 7,
-      "total_aberto": 104422
+      "total_aberto": 83305
     }
   ]
 }
