@@ -2,11 +2,11 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 593877.24
+      "saldo": 582725.06
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 289845.48
+      "saldo": 284342.04
     },
     {
       "faixa": "91–180 dias",
@@ -25,12 +25,12 @@
       "saldo": 18606.07
     }
   ],
-  "generated_at": "2026-12-04T06:37:28.724288",
+  "generated_at": "2026-12-04T15:27:50.678634",
   "kpis": {
-    "clientes_atraso": 75,
-    "total_aberto": 1286220.6600000001,
-    "total_atraso": 692343.4199999999,
-    "total_vencer": 593877.24
+    "clientes_atraso": 68,
+    "total_aberto": 1269565.04,
+    "total_atraso": 686839.98,
+    "total_vencer": 582725.0599999999
   },
   "ok": true,
   "proximos_vencimentos": [
@@ -87,7 +87,7 @@
       "cliente": "L. DA SILVA GUIMARAES - ME",
       "dias_atraso": -5,
       "loja": "Loja 1",
-      "saldo": 2853,
+      "saldo": 2303,
       "vencimento": "2026-12-09T00:00:00"
     },
     {

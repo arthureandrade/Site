@@ -2,32 +2,28 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 3648976
+      "saldo": 3654543
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 462941
-    },
-    {
-      "faixa": "91–180 dias",
-      "saldo": 89323
+      "saldo": 440543
     },
     {
       "faixa": "31–60 dias",
-      "saldo": 52498
+      "saldo": 37343
     },
     {
-      "faixa": "61–90 dias",
-      "saldo": 41968
+      "faixa": "91–180 dias",
+      "saldo": 20151
     }
   ],
-  "generated_at": "2026-12-04T06:37:30.883755",
+  "generated_at": "2026-12-04T15:27:52.220405",
   "kpis": {
     "a_vencer_7d": 777785,
     "juros_pagos": 86153,
-    "total_aberto": 4295706,
-    "total_pago_periodo": 5975939,
-    "total_vencido": 646730
+    "total_aberto": 4152580,
+    "total_pago_periodo": 6136864,
+    "total_vencido": 498037
   },
   "ok": true,
   "periodo_pagamentos": {
@@ -36,74 +32,74 @@
   },
   "proximos_vencimentos": [
     {
-      "dias_atraso": 177,
-      "fornecedor": "M E B TRANSPORTES LTDA",
-      "loja": "Loja 1",
-      "saldo": 6053,
-      "vencimento": "2026-06-10T00:00:00"
-    },
-    {
-      "dias_atraso": 177,
-      "fornecedor": "M E B TRANSPORTES LTDA",
-      "loja": "Loja 2",
-      "saldo": 6955,
-      "vencimento": "2026-06-10T00:00:00"
-    },
-    {
-      "dias_atraso": 177,
-      "fornecedor": "M E B TRANSPORTES LTDA",
-      "loja": "Loja 2",
-      "saldo": 768,
-      "vencimento": "2026-06-10T00:00:00"
-    },
-    {
-      "dias_atraso": 176,
-      "fornecedor": "M E B TRANSPORTES LTDA",
-      "loja": "Loja 1",
-      "saldo": 265,
-      "vencimento": "2026-06-11T00:00:00"
-    },
-    {
-      "dias_atraso": 175,
-      "fornecedor": "M E B TRANSPORTES LTDA",
-      "loja": "Loja 1",
-      "saldo": 979,
-      "vencimento": "2026-06-12T00:00:00"
-    },
-    {
-      "dias_atraso": 169,
-      "fornecedor": "M E B TRANSPORTES LTDA",
-      "loja": "Loja 1",
-      "saldo": 2760,
-      "vencimento": "2026-06-18T00:00:00"
-    },
-    {
-      "dias_atraso": 168,
-      "fornecedor": "M E B TRANSPORTES LTDA",
-      "loja": "Loja 1",
-      "saldo": 1100,
-      "vencimento": "2026-06-19T00:00:00"
-    },
-    {
-      "dias_atraso": 168,
-      "fornecedor": "M E B TRANSPORTES LTDA",
-      "loja": "Loja 2",
-      "saldo": 1369,
-      "vencimento": "2026-06-19T00:00:00"
-    },
-    {
-      "dias_atraso": 167,
-      "fornecedor": "M E B TRANSPORTES LTDA",
-      "loja": "Loja 1",
-      "saldo": 954,
-      "vencimento": "2026-06-20T00:00:00"
+      "dias_atraso": 166,
+      "fornecedor": "LENK TRANSPORTE E LOGISTICA LTDA (MARCELINHO CARRETEIRO)",
+      "loja": "Loja 4",
+      "saldo": 1853,
+      "vencimento": "2026-06-21T00:00:00"
     },
     {
       "dias_atraso": 166,
-      "fornecedor": "M E B TRANSPORTES LTDA",
-      "loja": "Loja 2",
-      "saldo": 4968,
+      "fornecedor": "LENK TRANSPORTE E LOGISTICA LTDA (MARCELINHO CARRETEIRO)",
+      "loja": "Loja 4",
+      "saldo": 2245,
       "vencimento": "2026-06-21T00:00:00"
+    },
+    {
+      "dias_atraso": 153,
+      "fornecedor": "METALURGICA RAMASSOL LTDA",
+      "loja": "Loja 4",
+      "saldo": 221,
+      "vencimento": "2026-07-04T00:00:00"
+    },
+    {
+      "dias_atraso": 151,
+      "fornecedor": "BEATRIZ BRITO DA SILVA",
+      "loja": "Loja 2",
+      "saldo": 145,
+      "vencimento": "2026-07-06T00:00:00"
+    },
+    {
+      "dias_atraso": 147,
+      "fornecedor": "BLACK  DECKER DO BRASIL LTDA",
+      "loja": "Loja 2",
+      "saldo": 1566,
+      "vencimento": "2026-07-10T00:00:00"
+    },
+    {
+      "dias_atraso": 134,
+      "fornecedor": "LENK TRANSPORTE E LOGISTICA LTDA (MARCELINHO CARRETEIRO)",
+      "loja": "Loja 4",
+      "saldo": 1001,
+      "vencimento": "2026-07-23T00:00:00"
+    },
+    {
+      "dias_atraso": 132,
+      "fornecedor": "METALURGICA RAMASSOL LTDA",
+      "loja": "Loja 4",
+      "saldo": 221,
+      "vencimento": "2026-07-25T00:00:00"
+    },
+    {
+      "dias_atraso": 125,
+      "fornecedor": "FACEBOOK SERVIÇOS ON LINE DO BRASIL",
+      "loja": "Loja 1",
+      "saldo": 1586,
+      "vencimento": "2026-08-01T00:00:00"
+    },
+    {
+      "dias_atraso": 119,
+      "fornecedor": "LENK TRANSPORTE E LOGISTICA LTDA (MARCELINHO CARRETEIRO)",
+      "loja": "Loja 4",
+      "saldo": 3969,
+      "vencimento": "2026-08-07T00:00:00"
+    },
+    {
+      "dias_atraso": 99,
+      "fornecedor": "D. PLASTIC - INDUSTRIA E COMERCIO DE ARTIGOS DE PLASTICOS",
+      "loja": "Loja 4",
+      "saldo": 6344,
+      "vencimento": "2026-08-27T00:00:00"
     }
   ],
   "tipo": "contas-pagar",
@@ -134,11 +130,6 @@
       "total_aberto": 181896
     },
     {
-      "fornecedor": "M E B TRANSPORTES LTDA",
-      "titulos": 68,
-      "total_aberto": 147729
-    },
-    {
       "fornecedor": "G.A. GESTAO EMPRESARIAL LTDA",
       "titulos": 1,
       "total_aberto": 131700
@@ -157,6 +148,11 @@
       "fornecedor": "METALURGICA RAMASSOL LTDA",
       "titulos": 7,
       "total_aberto": 83305
+    },
+    {
+      "fornecedor": "CSM-COMPONENTES SISTEMAS E MAQUINAS PARA CONSTRUCAO LTD",
+      "titulos": 13,
+      "total_aberto": 76734
     }
   ]
 }
