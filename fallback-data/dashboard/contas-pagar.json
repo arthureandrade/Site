@@ -2,108 +2,108 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 3653100
+      "saldo": 3648976
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 469952
+      "saldo": 462941
     },
     {
       "faixa": "91–180 dias",
-      "saldo": 91528
+      "saldo": 89323
     },
     {
       "faixa": "31–60 dias",
-      "saldo": 44016
+      "saldo": 52498
     },
     {
       "faixa": "61–90 dias",
-      "saldo": 39315
+      "saldo": 41968
     }
   ],
-  "generated_at": "2026-12-03T17:02:25.771632",
+  "generated_at": "2026-12-04T06:37:30.883755",
   "kpis": {
-    "a_vencer_7d": 706524,
+    "a_vencer_7d": 777785,
     "juros_pagos": 86153,
-    "total_aberto": 4297911,
-    "total_pago_periodo": 6209937,
-    "total_vencido": 644811
+    "total_aberto": 4295706,
+    "total_pago_periodo": 5975939,
+    "total_vencido": 646730
   },
   "ok": true,
   "periodo_pagamentos": {
-    "data_ate": "2026-12-03",
-    "data_de": "2026-11-03"
+    "data_ate": "2026-12-04",
+    "data_de": "2026-11-04"
   },
   "proximos_vencimentos": [
     {
-      "dias_atraso": 180,
-      "fornecedor": "M E B TRANSPORTES LTDA",
-      "loja": "Loja 1",
-      "saldo": 653,
-      "vencimento": "2026-06-06T00:00:00"
-    },
-    {
-      "dias_atraso": 180,
-      "fornecedor": "M E B TRANSPORTES LTDA",
-      "loja": "Loja 2",
-      "saldo": 1552,
-      "vencimento": "2026-06-06T00:00:00"
-    },
-    {
-      "dias_atraso": 176,
+      "dias_atraso": 177,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 1",
       "saldo": 6053,
       "vencimento": "2026-06-10T00:00:00"
     },
     {
-      "dias_atraso": 176,
+      "dias_atraso": 177,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 2",
       "saldo": 6955,
       "vencimento": "2026-06-10T00:00:00"
     },
     {
-      "dias_atraso": 176,
+      "dias_atraso": 177,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 2",
       "saldo": 768,
       "vencimento": "2026-06-10T00:00:00"
     },
     {
-      "dias_atraso": 175,
+      "dias_atraso": 176,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 1",
       "saldo": 265,
       "vencimento": "2026-06-11T00:00:00"
     },
     {
-      "dias_atraso": 174,
+      "dias_atraso": 175,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 1",
       "saldo": 979,
       "vencimento": "2026-06-12T00:00:00"
     },
     {
-      "dias_atraso": 168,
+      "dias_atraso": 169,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 1",
       "saldo": 2760,
       "vencimento": "2026-06-18T00:00:00"
     },
     {
-      "dias_atraso": 167,
+      "dias_atraso": 168,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 1",
       "saldo": 1100,
       "vencimento": "2026-06-19T00:00:00"
     },
     {
-      "dias_atraso": 167,
+      "dias_atraso": 168,
       "fornecedor": "M E B TRANSPORTES LTDA",
       "loja": "Loja 2",
       "saldo": 1369,
       "vencimento": "2026-06-19T00:00:00"
+    },
+    {
+      "dias_atraso": 167,
+      "fornecedor": "M E B TRANSPORTES LTDA",
+      "loja": "Loja 1",
+      "saldo": 954,
+      "vencimento": "2026-06-20T00:00:00"
+    },
+    {
+      "dias_atraso": 166,
+      "fornecedor": "M E B TRANSPORTES LTDA",
+      "loja": "Loja 2",
+      "saldo": 4968,
+      "vencimento": "2026-06-21T00:00:00"
     }
   ],
   "tipo": "contas-pagar",
@@ -135,8 +135,8 @@
     },
     {
       "fornecedor": "M E B TRANSPORTES LTDA",
-      "titulos": 70,
-      "total_aberto": 149934
+      "titulos": 68,
+      "total_aberto": 147729
     },
     {
       "fornecedor": "G.A. GESTAO EMPRESARIAL LTDA",
