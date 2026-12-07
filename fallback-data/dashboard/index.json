@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-07T04:37:09.501Z",
+  "generated_at": "2026-12-07T16:19:46.966Z",
   "source_api": "https://vendas.galpaodoaco.com",
   "arquivos": [
     {
       "file": "vendas.json",
-      "changed": true,
+      "changed": false,
       "ok": false
     },
     {
       "file": "cobranca.json",
-      "changed": true,
+      "changed": false,
       "ok": true
     },
     {
       "file": "contas-pagar.json",
-      "changed": true,
+      "changed": false,
       "ok": true
     }
   ]
