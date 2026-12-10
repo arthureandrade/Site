@@ -2,28 +2,28 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 3344040
+      "saldo": 3332682
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 710141
+      "saldo": 480386
     },
     {
       "faixa": "31–60 dias",
-      "saldo": 101905
+      "saldo": 72742
     },
     {
       "faixa": "91–180 dias",
       "saldo": 20151
     }
   ],
-  "generated_at": "2026-12-10T01:49:02.031489",
+  "generated_at": "2026-12-10T17:32:37.556453",
   "kpis": {
-    "a_vencer_7d": 453478,
+    "a_vencer_7d": 442120,
     "juros_pagos": 86655,
-    "total_aberto": 4176237,
-    "total_pago_periodo": 5608764,
-    "total_vencido": 832197
+    "total_aberto": 3905961,
+    "total_pago_periodo": 6421553,
+    "total_vencido": 573279
   },
   "ok": true,
   "periodo_pagamentos": {
@@ -106,8 +106,8 @@
   "top_fornecedores": [
     {
       "fornecedor": "ACO CEARENSE INDUSTRIAL LTDA EM RECUPERACAO JUDICIAL",
-      "titulos": 34,
-      "total_aberto": 839963
+      "titulos": 32,
+      "total_aberto": 790565
     },
     {
       "fornecedor": "AMAZON ACO INDUSTRIA E COMERCIO LTDA.",
@@ -116,8 +116,8 @@
     },
     {
       "fornecedor": "STEEL BR AMAZONIA FABRICACAO DE PRODUTOS TREFILADOS DE METAL LTDA",
-      "titulos": 8,
-      "total_aberto": 740890
+      "titulos": 7,
+      "total_aberto": 616113
     },
     {
       "fornecedor": "CIPALAM IND. COM. DE LAMINADOS LTDA",
@@ -150,9 +150,9 @@
       "total_aberto": 83305
     },
     {
-      "fornecedor": "CSM-COMPONENTES SISTEMAS E MAQUINAS PARA CONSTRUCAO LTD",
-      "titulos": 13,
-      "total_aberto": 76734
+      "fornecedor": "GERDAU ACOS LONGOS SA",
+      "titulos": 12,
+      "total_aberto": 64552
     }
   ]
 }
