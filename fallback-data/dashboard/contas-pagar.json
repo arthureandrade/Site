@@ -2,15 +2,15 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 3372573
+      "saldo": 3537590
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 440235
+      "saldo": 414614
     },
     {
       "faixa": "31–60 dias",
-      "saldo": 104843
+      "saldo": 99304
     },
     {
       "faixa": "91–180 dias",
@@ -21,85 +21,85 @@
       "saldo": 139
     }
   ],
-  "generated_at": "2026-12-14T08:54:57.249650",
+  "generated_at": "2026-12-15T06:40:24.910702",
   "kpis": {
-    "a_vencer_7d": 278031,
+    "a_vencer_7d": 249796,
     "juros_pagos": 86655,
-    "total_aberto": 3937941,
-    "total_pago_periodo": 5846122,
-    "total_vencido": 565368
+    "total_aberto": 4071798,
+    "total_pago_periodo": 6458399,
+    "total_vencido": 534208
   },
   "ok": true,
   "periodo_pagamentos": {
-    "data_ate": "2026-12-14",
-    "data_de": "2026-11-14"
+    "data_ate": "2026-12-15",
+    "data_de": "2026-11-15"
   },
   "proximos_vencimentos": [
     {
-      "dias_atraso": 176,
+      "dias_atraso": 177,
       "fornecedor": "LENK TRANSPORTE E LOGISTICA LTDA (MARCELINHO CARRETEIRO)",
       "loja": "Loja 4",
       "saldo": 1853,
       "vencimento": "2026-06-21T00:00:00"
     },
     {
-      "dias_atraso": 176,
+      "dias_atraso": 177,
       "fornecedor": "LENK TRANSPORTE E LOGISTICA LTDA (MARCELINHO CARRETEIRO)",
       "loja": "Loja 4",
       "saldo": 2245,
       "vencimento": "2026-06-21T00:00:00"
     },
     {
-      "dias_atraso": 163,
+      "dias_atraso": 164,
       "fornecedor": "METALURGICA RAMASSOL LTDA",
       "loja": "Loja 4",
       "saldo": 221,
       "vencimento": "2026-07-04T00:00:00"
     },
     {
-      "dias_atraso": 161,
+      "dias_atraso": 162,
       "fornecedor": "BEATRIZ BRITO DA SILVA",
       "loja": "Loja 2",
       "saldo": 145,
       "vencimento": "2026-07-06T00:00:00"
     },
     {
-      "dias_atraso": 157,
+      "dias_atraso": 158,
       "fornecedor": "BLACK  DECKER DO BRASIL LTDA",
       "loja": "Loja 2",
       "saldo": 1566,
       "vencimento": "2026-07-10T00:00:00"
     },
     {
-      "dias_atraso": 144,
+      "dias_atraso": 145,
       "fornecedor": "LENK TRANSPORTE E LOGISTICA LTDA (MARCELINHO CARRETEIRO)",
       "loja": "Loja 4",
       "saldo": 1001,
       "vencimento": "2026-07-23T00:00:00"
     },
     {
-      "dias_atraso": 142,
+      "dias_atraso": 143,
       "fornecedor": "METALURGICA RAMASSOL LTDA",
       "loja": "Loja 4",
       "saldo": 221,
       "vencimento": "2026-07-25T00:00:00"
     },
     {
-      "dias_atraso": 135,
+      "dias_atraso": 136,
       "fornecedor": "FACEBOOK SERVIÇOS ON LINE DO BRASIL",
       "loja": "Loja 1",
       "saldo": 1586,
       "vencimento": "2026-08-01T00:00:00"
     },
     {
-      "dias_atraso": 129,
+      "dias_atraso": 130,
       "fornecedor": "LENK TRANSPORTE E LOGISTICA LTDA (MARCELINHO CARRETEIRO)",
       "loja": "Loja 4",
       "saldo": 3969,
       "vencimento": "2026-08-07T00:00:00"
     },
     {
-      "dias_atraso": 109,
+      "dias_atraso": 110,
       "fornecedor": "D. PLASTIC - INDUSTRIA E COMERCIO DE ARTIGOS DE PLASTICOS",
       "loja": "Loja 4",
       "saldo": 6344,
@@ -109,14 +109,14 @@
   "tipo": "contas-pagar",
   "top_fornecedores": [
     {
-      "fornecedor": "ACO CEARENSE INDUSTRIAL LTDA EM RECUPERACAO JUDICIAL",
-      "titulos": 36,
-      "total_aberto": 884418
+      "fornecedor": "AMAZON ACO INDUSTRIA E COMERCIO LTDA.",
+      "titulos": 15,
+      "total_aberto": 952234
     },
     {
-      "fornecedor": "AMAZON ACO INDUSTRIA E COMERCIO LTDA.",
-      "titulos": 12,
-      "total_aberto": 678247
+      "fornecedor": "ACO CEARENSE INDUSTRIAL LTDA EM RECUPERACAO JUDICIAL",
+      "titulos": 34,
+      "total_aberto": 872414
     },
     {
       "fornecedor": "STEEL BR AMAZONIA FABRICACAO DE PRODUTOS TREFILADOS DE METAL LTDA",
@@ -124,14 +124,14 @@
       "total_aberto": 616113
     },
     {
-      "fornecedor": "CIPALAM IND. COM. DE LAMINADOS LTDA",
-      "titulos": 6,
-      "total_aberto": 235252
-    },
-    {
       "fornecedor": "MAGGI ADMINISTRADORA DE CONSORCIOS LTDA",
       "titulos": 52,
       "total_aberto": 181896
+    },
+    {
+      "fornecedor": "CIPALAM IND. COM. DE LAMINADOS LTDA",
+      "titulos": 4,
+      "total_aberto": 154380
     },
     {
       "fornecedor": "G.A. GESTAO EMPRESARIAL LTDA",
@@ -144,11 +144,6 @@
       "total_aberto": 126296
     },
     {
-      "fornecedor": "CIPALAM INDUSTRIA E COMERCIO DE LAMINADOS LTDA",
-      "titulos": 6,
-      "total_aberto": 92700
-    },
-    {
       "fornecedor": "METALURGICA RAMASSOL LTDA",
       "titulos": 7,
       "total_aberto": 83305
@@ -157,6 +152,11 @@
       "fornecedor": "GERDAU ACOS LONGOS SA",
       "titulos": 12,
       "total_aberto": 64552
+    },
+    {
+      "fornecedor": "CIPALAM INDUSTRIA E COMERCIO DE LAMINADOS LTDA",
+      "titulos": 4,
+      "total_aberto": 63664
     }
   ]
 }
