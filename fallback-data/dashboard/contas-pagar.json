@@ -2,15 +2,15 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 3465694
+      "saldo": 3620730
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 428416
+      "saldo": 429398
     },
     {
       "faixa": "31–60 dias",
-      "saldo": 99304
+      "saldo": 97457
     },
     {
       "faixa": "91–180 dias",
@@ -21,13 +21,13 @@
       "saldo": 139
     }
   ],
-  "generated_at": "2026-12-16T00:52:38.619730",
+  "generated_at": "2026-12-16T18:48:19.047939",
   "kpis": {
-    "a_vencer_7d": 311327,
+    "a_vencer_7d": 311809,
     "juros_pagos": 86655,
-    "total_aberto": 4013704,
-    "total_pago_periodo": 6779001,
-    "total_vencido": 548010
+    "total_aberto": 4167875,
+    "total_pago_periodo": 6793762,
+    "total_vencido": 547145
   },
   "ok": true,
   "periodo_pagamentos": {
@@ -124,6 +124,11 @@
       "total_aberto": 616113
     },
     {
+      "fornecedor": "SIDERÚRGICA NORTE BRASIL S.A.",
+      "titulos": 7,
+      "total_aberto": 206262
+    },
+    {
       "fornecedor": "MAGGI ADMINISTRADORA DE CONSORCIOS LTDA",
       "titulos": 52,
       "total_aberto": 181896
@@ -152,11 +157,6 @@
       "fornecedor": "GERDAU ACOS LONGOS SA",
       "titulos": 12,
       "total_aberto": 64552
-    },
-    {
-      "fornecedor": "CIPALAM INDUSTRIA E COMERCIO DE LAMINADOS LTDA",
-      "titulos": 4,
-      "total_aberto": 63664
     }
   ]
 }
