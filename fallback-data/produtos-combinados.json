@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T20:29:38.620Z",
+  "generated_at": "2026-12-17T23:50:37.903Z",
   "source_api": "https://vendas.galpaodoaco.com/api",
-  "source_total": 7597,
-  "total": 7597,
+  "source_total": 7598,
+  "total": 7598,
   "produtos": [
     {
       "descricao": "",
@@ -1896,7 +1896,7 @@
     },
     {
       "descricao": "",
-      "estoque": 39,
+      "estoque": 38,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/11575.jpg?v=1787692009698000000",
       "grupo": 2,
       "id": 11575,
@@ -2016,7 +2016,7 @@
     },
     {
       "descricao": "",
-      "estoque": 22,
+      "estoque": 21,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/11584.jpg?v=1787692027381000000",
       "grupo": 2,
       "id": 11584,
@@ -5241,7 +5241,7 @@
     },
     {
       "descricao": "",
-      "estoque": 1688,
+      "estoque": 1687,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/911.jpg?v=1777490853387000000",
       "grupo": 3,
       "id": 911,
@@ -7131,7 +7131,7 @@
     },
     {
       "descricao": "",
-      "estoque": 844,
+      "estoque": 842,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/695.jpg?v=1774722492879101200",
       "grupo": 6,
       "id": 695,
@@ -7176,7 +7176,7 @@
     },
     {
       "descricao": "",
-      "estoque": 300,
+      "estoque": 299,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/1309.jpg?v=1774724657066023300",
       "grupo": 6,
       "id": 1309,
@@ -7461,7 +7461,7 @@
     },
     {
       "descricao": "",
-      "estoque": 1150,
+      "estoque": 1149,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/135.jpg?v=1774720543436294300",
       "grupo": 87,
       "id": 135,
@@ -7881,7 +7881,7 @@
     },
     {
       "descricao": "",
-      "estoque": 5005,
+      "estoque": 5004,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/117.jpg?v=1774720449191687200",
       "grupo": 6,
       "id": 117,
@@ -8991,7 +8991,7 @@
     },
     {
       "descricao": "",
-      "estoque": 118,
+      "estoque": 109,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/1918.jpg?v=1774726491789220800",
       "grupo": 80,
       "id": 1918,
@@ -13131,7 +13131,7 @@
     },
     {
       "descricao": "",
-      "estoque": 106,
+      "estoque": 104,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/3987.jpg?v=1786396427997000000",
       "grupo": 10,
       "id": 3987,
@@ -13716,7 +13716,7 @@
     },
     {
       "descricao": "",
-      "estoque": 65,
+      "estoque": 63,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/12775.jpg?v=1782424523842000000",
       "grupo": 10,
       "id": 12775,
@@ -16638,6 +16638,21 @@
       "unidade": "UN",
       "fallback_foto_url": "https://raw.githubusercontent.com/arthureandrade/Site/main/fallback-data/fotos/10622.jpg?v=784338c24f0e7a4b",
       "fallback_foto_version": "784338c24f0e7a4b"
+    },
+    {
+      "descricao": "",
+      "estoque": 0,
+      "foto_url": null,
+      "grupo": 94,
+      "id": 14832,
+      "marca": "",
+      "nome": "CABO B 2.5MM 750V PRETO METRO COBRECOM",
+      "preco": 0,
+      "secao": 10,
+      "subgrupo": 9999,
+      "unidade": "UN",
+      "fallback_foto_url": null,
+      "fallback_foto_version": null
     },
     {
       "descricao": "",
@@ -30261,7 +30276,7 @@
     },
     {
       "descricao": "",
-      "estoque": 21,
+      "estoque": 20,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/12923.jpg?v=1779398250677000000",
       "grupo": 43,
       "id": 12923,
@@ -32766,7 +32781,7 @@
     },
     {
       "descricao": "",
-      "estoque": 49,
+      "estoque": 48,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/12586.jpg?v=1774746590048315600",
       "grupo": 2,
       "id": 12586,
@@ -33966,7 +33981,7 @@
     },
     {
       "descricao": "",
-      "estoque": 603,
+      "estoque": 585,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/11386.jpg?v=1774742943656858600",
       "grupo": 27,
       "id": 11386,
@@ -34941,7 +34956,7 @@
     },
     {
       "descricao": "",
-      "estoque": 17,
+      "estoque": 16,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/11150.jpg?v=1786559526150000000",
       "grupo": 92,
       "id": 11150,
@@ -36696,7 +36711,7 @@
     },
     {
       "descricao": "",
-      "estoque": 872,
+      "estoque": 868,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/11215.jpg?v=1774742381928054600",
       "grupo": 30,
       "id": 11215,
@@ -36966,7 +36981,7 @@
     },
     {
       "descricao": "",
-      "estoque": 8568,
+      "estoque": 8534,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/11874.jpg?v=1786391840010000000",
       "grupo": 30,
       "id": 11874,
@@ -37386,7 +37401,7 @@
     },
     {
       "descricao": "",
-      "estoque": 140,
+      "estoque": 137,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/547.jpg?v=1786390071820000000",
       "grupo": 30,
       "id": 547,
@@ -37416,7 +37431,7 @@
     },
     {
       "descricao": "",
-      "estoque": 11,
+      "estoque": 8,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/11878.jpg?v=1786391840185000000",
       "grupo": 30,
       "id": 11878,
@@ -39156,7 +39171,7 @@
     },
     {
       "descricao": "",
-      "estoque": 3613,
+      "estoque": 3611,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/3963.jpg?v=1774732931885544200",
       "grupo": 32,
       "id": 3963,
@@ -39186,7 +39201,7 @@
     },
     {
       "descricao": "",
-      "estoque": 1770,
+      "estoque": 1764,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/3964.jpg?v=1774732935493901900",
       "grupo": 32,
       "id": 3964,
@@ -39201,7 +39216,7 @@
     },
     {
       "descricao": "",
-      "estoque": 768,
+      "estoque": 765,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/3965.jpg?v=1774732939327735900",
       "grupo": 32,
       "id": 3965,
@@ -39456,7 +39471,7 @@
     },
     {
       "descricao": "",
-      "estoque": 478,
+      "estoque": 476,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/67.jpg?v=1786137567044000000",
       "grupo": 32,
       "id": 67,
@@ -40431,7 +40446,7 @@
     },
     {
       "descricao": "",
-      "estoque": 1941,
+      "estoque": 1935,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/47.jpg?v=1786391962442000000",
       "grupo": 33,
       "id": 47,
@@ -40446,7 +40461,7 @@
     },
     {
       "descricao": "",
-      "estoque": 68,
+      "estoque": 65,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/11040.jpg?v=1774741843060716400",
       "grupo": 33,
       "id": 11040,
@@ -46131,7 +46146,7 @@
     },
     {
       "descricao": "",
-      "estoque": 215,
+      "estoque": 214,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/12559.jpg?v=1786478033424000000",
       "grupo": 40,
       "id": 12559,
@@ -46341,7 +46356,7 @@
     },
     {
       "descricao": "",
-      "estoque": 278,
+      "estoque": 277,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/75.jpg?v=1783179605280000000",
       "grupo": 41,
       "id": 75,
@@ -46521,7 +46536,7 @@
     },
     {
       "descricao": "",
-      "estoque": 19,
+      "estoque": 18,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/478.jpg?v=1783179646859000000",
       "grupo": 41,
       "id": 478,
@@ -46626,7 +46641,7 @@
     },
     {
       "descricao": "",
-      "estoque": 17,
+      "estoque": 16,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/290.jpg?v=1783179638522000000",
       "grupo": 41,
       "id": 290,
@@ -46716,7 +46731,7 @@
     },
     {
       "descricao": "",
-      "estoque": 55,
+      "estoque": 54,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/1777.jpg?v=1783179665538000000",
       "grupo": 41,
       "id": 1777,
@@ -63231,7 +63246,7 @@
     },
     {
       "descricao": "",
-      "estoque": 759,
+      "estoque": 758,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/11491.jpg?v=1787692001780000000",
       "grupo": 34,
       "id": 11491,
@@ -67701,7 +67716,7 @@
     },
     {
       "descricao": "",
-      "estoque": -5,
+      "estoque": -6,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/1326.jpg?v=1774724712643856900",
       "grupo": 60,
       "id": 1326,
@@ -67866,7 +67881,7 @@
     },
     {
       "descricao": "",
-      "estoque": 1509,
+      "estoque": 1506,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/1296.jpg?v=1774724620819598600",
       "grupo": 60,
       "id": 1296,
@@ -67881,7 +67896,7 @@
     },
     {
       "descricao": "",
-      "estoque": 117,
+      "estoque": 111,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/17.jpg?v=1774720064346756600",
       "grupo": 60,
       "id": 17,
@@ -67956,7 +67971,7 @@
     },
     {
       "descricao": "",
-      "estoque": 53,
+      "estoque": 49,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/468.jpg?v=1774721690159200500",
       "grupo": 60,
       "id": 468,
@@ -67971,7 +67986,7 @@
     },
     {
       "descricao": "",
-      "estoque": 1492,
+      "estoque": 1482,
       "foto_url": null,
       "grupo": 60,
       "id": 20,
@@ -68256,7 +68271,7 @@
     },
     {
       "descricao": "",
-      "estoque": 14,
+      "estoque": 2,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/150.jpg?v=1774720595816112300",
       "grupo": 60,
       "id": 150,
@@ -68346,7 +68361,7 @@
     },
     {
       "descricao": "",
-      "estoque": 180,
+      "estoque": 169,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/12060.jpg?v=1774745068818638500",
       "grupo": 60,
       "id": 12060,
@@ -68541,7 +68556,7 @@
     },
     {
       "descricao": "",
-      "estoque": 16,
+      "estoque": 10,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/1148.jpg?v=1774724196343433900",
       "grupo": 60,
       "id": 1148,
@@ -68556,7 +68571,7 @@
     },
     {
       "descricao": "",
-      "estoque": 26,
+      "estoque": 25,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/639.jpg?v=1774722311926279000",
       "grupo": 60,
       "id": 639,
@@ -68631,7 +68646,7 @@
     },
     {
       "descricao": "",
-      "estoque": 78,
+      "estoque": 77,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/149.jpg?v=1774720591864756300",
       "grupo": 60,
       "id": 149,
@@ -68721,7 +68736,7 @@
     },
     {
       "descricao": "",
-      "estoque": 130,
+      "estoque": 128,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/741.jpg?v=1774722669984819500",
       "grupo": 60,
       "id": 741,
@@ -68781,7 +68796,7 @@
     },
     {
       "descricao": "",
-      "estoque": 565,
+      "estoque": 562,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/3658.jpg?v=1774732125075092200",
       "grupo": 60,
       "id": 3658,
@@ -68976,7 +68991,7 @@
     },
     {
       "descricao": "",
-      "estoque": 11,
+      "estoque": 10,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/5699.jpg?v=1774739012475867100",
       "grupo": 35,
       "id": 5699,
@@ -71931,7 +71946,7 @@
     },
     {
       "descricao": "",
-      "estoque": 16,
+      "estoque": 15,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/11524.jpg?v=1774743422825519300",
       "grupo": 34,
       "id": 11524,
@@ -76056,7 +76071,7 @@
     },
     {
       "descricao": "",
-      "estoque": 566,
+      "estoque": 562,
       "foto_url": null,
       "grupo": 65,
       "id": 4,
@@ -76161,7 +76176,7 @@
     },
     {
       "descricao": "",
-      "estoque": 1971,
+      "estoque": 1969,
       "foto_url": null,
       "grupo": 65,
       "id": 7,
@@ -76881,7 +76896,7 @@
     },
     {
       "descricao": "",
-      "estoque": 7542,
+      "estoque": 7521,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/4195.jpg?v=1786477749297000000",
       "grupo": 64,
       "id": 4195,
@@ -83601,7 +83616,7 @@
     },
     {
       "descricao": "",
-      "estoque": -274,
+      "estoque": -323,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/4141.jpg?v=1774733443399806700",
       "grupo": 66,
       "id": 4141,
@@ -83646,7 +83661,7 @@
     },
     {
       "descricao": "",
-      "estoque": 1598,
+      "estoque": 1590,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/513.jpg?v=1774721904938251500",
       "grupo": 66,
       "id": 513,
@@ -85911,7 +85926,7 @@
     },
     {
       "descricao": "",
-      "estoque": 81,
+      "estoque": 80,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/1526.jpg?v=1786481051272000000",
       "grupo": 64,
       "id": 1526,
@@ -87186,7 +87201,7 @@
     },
     {
       "descricao": "",
-      "estoque": 77,
+      "estoque": 76,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/11143.jpg?v=1786202760941000000",
       "grupo": 69,
       "id": 11143,
@@ -88851,7 +88866,7 @@
     },
     {
       "descricao": "",
-      "estoque": 3746,
+      "estoque": 3711,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/1633.jpg?v=1788297902844000000",
       "grupo": 64,
       "id": 1633,
@@ -93141,7 +93156,7 @@
     },
     {
       "descricao": "",
-      "estoque": 156,
+      "estoque": 154,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/91.jpg?v=1786559098653000000",
       "grupo": 71,
       "id": 91,
@@ -93351,7 +93366,7 @@
     },
     {
       "descricao": "",
-      "estoque": 164,
+      "estoque": 162,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/90.jpg?v=1786559098056000000",
       "grupo": 71,
       "id": 90,
@@ -95646,7 +95661,7 @@
     },
     {
       "descricao": "",
-      "estoque": 4,
+      "estoque": 3,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/3040.jpg?v=1782161874446000000",
       "grupo": 43,
       "id": 3040,
@@ -102666,7 +102681,7 @@
     },
     {
       "descricao": "",
-      "estoque": 512,
+      "estoque": 508,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/14008.jpg?v=1786389711949000000",
       "grupo": 79,
       "id": 14008,
@@ -103386,7 +103401,7 @@
     },
     {
       "descricao": "",
-      "estoque": 1146,
+      "estoque": 1156,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/5114.jpg?v=1774736987123619600",
       "grupo": 80,
       "id": 5114,
@@ -104256,7 +104271,7 @@
     },
     {
       "descricao": "",
-      "estoque": 239,
+      "estoque": 237,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/1812.jpg?v=1786480365703000000",
       "grupo": 82,
       "id": 1812,
@@ -104301,7 +104316,7 @@
     },
     {
       "descricao": "",
-      "estoque": 212,
+      "estoque": 211,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/11045.jpg?v=1779483062703000000",
       "grupo": 82,
       "id": 11045,
@@ -104691,7 +104706,7 @@
     },
     {
       "descricao": "",
-      "estoque": 75,
+      "estoque": 74,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/13665.jpg?v=1783179588708000000",
       "grupo": 83,
       "id": 13665,
@@ -106041,7 +106056,7 @@
     },
     {
       "descricao": "",
-      "estoque": 17,
+      "estoque": 15,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/2282.jpg?v=1786480365839000000",
       "grupo": 83,
       "id": 2282,
@@ -109071,7 +109086,7 @@
     },
     {
       "descricao": "",
-      "estoque": 460,
+      "estoque": 457,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/11194.jpg?v=1774742342520617300",
       "grupo": 87,
       "id": 11194,
@@ -110676,7 +110691,7 @@
     },
     {
       "descricao": "",
-      "estoque": 420,
+      "estoque": 419,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/186.jpg?v=1789508303481000000",
       "grupo": 85,
       "id": 186,
@@ -110706,7 +110721,7 @@
     },
     {
       "descricao": "",
-      "estoque": 319,
+      "estoque": 318,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/185.jpg?v=1789508303616000000",
       "grupo": 85,
       "id": 185,
@@ -110796,7 +110811,7 @@
     },
     {
       "descricao": "",
-      "estoque": 511,
+      "estoque": 510,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/132.jpg?v=1789508300120000000",
       "grupo": 85,
       "id": 132,
@@ -111126,7 +111141,7 @@
     },
     {
       "descricao": "",
-      "estoque": 122,
+      "estoque": 121,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/12550.jpg?v=1789508352948000000",
       "grupo": 85,
       "id": 12550,
@@ -112041,7 +112056,7 @@
     },
     {
       "descricao": "",
-      "estoque": 80369,
+      "estoque": 79849,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/10081.jpg?v=1774739215931364300",
       "grupo": 72,
       "id": 10081,
@@ -112506,7 +112521,7 @@
     },
     {
       "descricao": "",
-      "estoque": 792,
+      "estoque": 791,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/5628.jpg?v=1786202760862000000",
       "grupo": 69,
       "id": 5628,
@@ -113616,7 +113631,7 @@
     },
     {
       "descricao": "",
-      "estoque": 95,
+      "estoque": 94,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/136.jpg?v=1783179579968000000",
       "grupo": 83,
       "id": 136,
@@ -113676,7 +113691,7 @@
     },
     {
       "descricao": "",
-      "estoque": 32,
+      "estoque": 31,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/3663.jpg?v=1783179583495000000",
       "grupo": 83,
       "id": 3663,
@@ -113736,7 +113751,7 @@
     },
     {
       "descricao": "",
-      "estoque": 124,
+      "estoque": 123,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/140.jpg?v=1783179581897000000",
       "grupo": 83,
       "id": 140,
@@ -113841,7 +113856,7 @@
     },
     {
       "descricao": "",
-      "estoque": 107,
+      "estoque": 96,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/13385.jpg?v=1786387725456000000",
       "grupo": 8,
       "id": 13385,
