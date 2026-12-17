@@ -2,11 +2,11 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 452163.32
+      "saldo": 462511.1
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 214161.49
+      "saldo": 195488.81
     },
     {
       "faixa": "91–180 dias",
@@ -25,12 +25,12 @@
       "saldo": 37996.86
     }
   ],
-  "generated_at": "2026-12-17T05:24:57.435601",
+  "generated_at": "2026-12-17T11:58:59.133208",
   "kpis": {
-    "clientes_atraso": 63,
-    "total_aberto": 1145352.3599999999,
-    "total_atraso": 693189.04,
-    "total_vencer": 452163.32000000007
+    "clientes_atraso": 61,
+    "total_aberto": 1137027.46,
+    "total_atraso": 674516.36,
+    "total_vencer": 462511.10000000003
   },
   "ok": true,
   "proximos_vencimentos": [
@@ -122,8 +122,8 @@
     {
       "cliente": "CAPITAL CONSTRUCAO, INDUSTRIA, SERVICOS E COMERCIO LTDA",
       "maior_atraso": 163,
-      "titulos": 2,
-      "total_atraso": 81703.81000000001
+      "titulos": 1,
+      "total_atraso": 78444.35
     },
     {
       "cliente": "FABIO RAIOL FEITOSA",
