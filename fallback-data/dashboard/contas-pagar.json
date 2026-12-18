@@ -6,7 +6,7 @@
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 415469
+      "saldo": 298320
     },
     {
       "faixa": "31–60 dias",
@@ -21,13 +21,13 @@
       "saldo": 1339
     }
   ],
-  "generated_at": "2026-12-18T16:33:05.863045",
+  "generated_at": "2026-12-18T19:53:07.107538",
   "kpis": {
     "a_vencer_7d": 318343,
     "juros_pagos": 86655,
-    "total_aberto": 4184644,
-    "total_pago_periodo": 6243273,
-    "total_vencido": 544371
+    "total_aberto": 4067495,
+    "total_pago_periodo": 6597492,
+    "total_vencido": 427222
   },
   "ok": true,
   "periodo_pagamentos": {
@@ -115,8 +115,8 @@
     },
     {
       "fornecedor": "ACO CEARENSE INDUSTRIAL LTDA EM RECUPERACAO JUDICIAL",
-      "titulos": 34,
-      "total_aberto": 872414
+      "titulos": 28,
+      "total_aberto": 758037
     },
     {
       "fornecedor": "STEEL BR AMAZONIA FABRICACAO DE PRODUTOS TREFILADOS DE METAL LTDA",
