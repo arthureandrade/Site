@@ -2,11 +2,11 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 493716.74
+      "saldo": 498289.61
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 199662.11000000002
+      "saldo": 198312.11000000002
     },
     {
       "faixa": "91–180 dias",
@@ -25,12 +25,12 @@
       "saldo": 36032.74
     }
   ],
-  "generated_at": "2026-12-18T05:59:50.968607",
+  "generated_at": "2026-12-18T12:10:08.814118",
   "kpis": {
-    "clientes_atraso": 63,
-    "total_aberto": 1172705.58,
-    "total_atraso": 678988.84,
-    "total_vencer": 493716.74
+    "clientes_atraso": 62,
+    "total_aberto": 1175928.45,
+    "total_atraso": 677638.84,
+    "total_vencer": 498289.61
   },
   "ok": true,
   "proximos_vencimentos": [
