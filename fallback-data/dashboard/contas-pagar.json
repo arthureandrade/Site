@@ -2,108 +2,108 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 3640273
+      "saldo": 3637594
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 298320
+      "saldo": 291816
     },
     {
       "faixa": "31–60 dias",
-      "saldo": 107412
+      "saldo": 116595
     },
     {
       "faixa": "91–180 dias",
-      "saldo": 20151
+      "saldo": 16053
     },
     {
       "faixa": "61–90 dias",
       "saldo": 1339
     }
   ],
-  "generated_at": "2026-12-18T23:58:39.963054",
+  "generated_at": "2026-12-19T05:58:04.363124",
   "kpis": {
-    "a_vencer_7d": 318343,
+    "a_vencer_7d": 326313,
     "juros_pagos": 86655,
-    "total_aberto": 4067495,
-    "total_pago_periodo": 6597492,
-    "total_vencido": 427222
+    "total_aberto": 4063397,
+    "total_pago_periodo": 6408030,
+    "total_vencido": 425803
   },
   "ok": true,
   "periodo_pagamentos": {
-    "data_ate": "2026-12-18",
-    "data_de": "2026-11-18"
+    "data_ate": "2026-12-19",
+    "data_de": "2026-11-19"
   },
   "proximos_vencimentos": [
     {
-      "dias_atraso": 180,
-      "fornecedor": "LENK TRANSPORTE E LOGISTICA LTDA (MARCELINHO CARRETEIRO)",
-      "loja": "Loja 4",
-      "saldo": 1853,
-      "vencimento": "2026-06-21T00:00:00"
-    },
-    {
-      "dias_atraso": 180,
-      "fornecedor": "LENK TRANSPORTE E LOGISTICA LTDA (MARCELINHO CARRETEIRO)",
-      "loja": "Loja 4",
-      "saldo": 2245,
-      "vencimento": "2026-06-21T00:00:00"
-    },
-    {
-      "dias_atraso": 167,
+      "dias_atraso": 168,
       "fornecedor": "METALURGICA RAMASSOL LTDA",
       "loja": "Loja 4",
       "saldo": 221,
       "vencimento": "2026-07-04T00:00:00"
     },
     {
-      "dias_atraso": 165,
+      "dias_atraso": 166,
       "fornecedor": "BEATRIZ BRITO DA SILVA",
       "loja": "Loja 2",
       "saldo": 145,
       "vencimento": "2026-07-06T00:00:00"
     },
     {
-      "dias_atraso": 161,
+      "dias_atraso": 162,
       "fornecedor": "BLACK  DECKER DO BRASIL LTDA",
       "loja": "Loja 2",
       "saldo": 1566,
       "vencimento": "2026-07-10T00:00:00"
     },
     {
-      "dias_atraso": 148,
+      "dias_atraso": 149,
       "fornecedor": "LENK TRANSPORTE E LOGISTICA LTDA (MARCELINHO CARRETEIRO)",
       "loja": "Loja 4",
       "saldo": 1001,
       "vencimento": "2026-07-23T00:00:00"
     },
     {
-      "dias_atraso": 146,
+      "dias_atraso": 147,
       "fornecedor": "METALURGICA RAMASSOL LTDA",
       "loja": "Loja 4",
       "saldo": 221,
       "vencimento": "2026-07-25T00:00:00"
     },
     {
-      "dias_atraso": 139,
+      "dias_atraso": 140,
       "fornecedor": "FACEBOOK SERVIÇOS ON LINE DO BRASIL",
       "loja": "Loja 1",
       "saldo": 1586,
       "vencimento": "2026-08-01T00:00:00"
     },
     {
-      "dias_atraso": 133,
+      "dias_atraso": 134,
       "fornecedor": "LENK TRANSPORTE E LOGISTICA LTDA (MARCELINHO CARRETEIRO)",
       "loja": "Loja 4",
       "saldo": 3969,
       "vencimento": "2026-08-07T00:00:00"
     },
     {
-      "dias_atraso": 113,
+      "dias_atraso": 114,
       "fornecedor": "D. PLASTIC - INDUSTRIA E COMERCIO DE ARTIGOS DE PLASTICOS",
       "loja": "Loja 4",
       "saldo": 6344,
       "vencimento": "2026-08-27T00:00:00"
+    },
+    {
+      "dias_atraso": 107,
+      "fornecedor": "FACEBOOK SERVIÇOS ON LINE DO BRASIL",
+      "loja": "Loja 1",
+      "saldo": 1000,
+      "vencimento": "2026-09-03T00:00:00"
+    },
+    {
+      "dias_atraso": 67,
+      "fornecedor": "BRASCOLA LTDA - EM RECUPERACAO JUDICIAL",
+      "loja": "Loja 1",
+      "saldo": 139,
+      "vencimento": "2026-10-13T00:00:00"
     }
   ],
   "tipo": "contas-pagar",
