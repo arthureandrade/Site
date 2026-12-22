@@ -2,7 +2,7 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 3639145
+      "saldo": 3860274
     },
     {
       "faixa": "1–30 dias",
@@ -21,12 +21,12 @@
       "saldo": 1339
     }
   ],
-  "generated_at": "2026-12-22T13:28:38.894435",
+  "generated_at": "2026-12-22T18:23:04.499949",
   "kpis": {
     "a_vencer_7d": 501626,
     "juros_pagos": 86655,
-    "total_aberto": 4011214,
-    "total_pago_periodo": 6573072,
+    "total_aberto": 4232343,
+    "total_pago_periodo": 6586662,
     "total_vencido": 372069
   },
   "ok": true,
@@ -124,14 +124,14 @@
       "total_aberto": 616113
     },
     {
+      "fornecedor": "CIPALAM IND. COM. DE LAMINADOS LTDA",
+      "titulos": 12,
+      "total_aberto": 316612
+    },
+    {
       "fornecedor": "MAGGI ADMINISTRADORA DE CONSORCIOS LTDA",
       "titulos": 52,
       "total_aberto": 181896
-    },
-    {
-      "fornecedor": "CIPALAM IND. COM. DE LAMINADOS LTDA",
-      "titulos": 4,
-      "total_aberto": 154380
     },
     {
       "fornecedor": "SIDERÚRGICA NORTE BRASIL S.A.",
@@ -144,6 +144,11 @@
       "total_aberto": 131700
     },
     {
+      "fornecedor": "CIPALAM INDUSTRIA E COMERCIO DE LAMINADOS LTDA",
+      "titulos": 8,
+      "total_aberto": 121896
+    },
+    {
       "fornecedor": "ARCELORMITTAL BRASIL S.A.",
       "titulos": 17,
       "total_aberto": 91444
@@ -152,11 +157,6 @@
       "fornecedor": "METALURGICA RAMASSOL LTDA",
       "titulos": 7,
       "total_aberto": 83305
-    },
-    {
-      "fornecedor": "GERDAU ACOS LONGOS SA",
-      "titulos": 12,
-      "total_aberto": 64552
     }
   ]
 }

@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-22T13:28:35.442154",
+  "generated_at": "2026-12-22T18:23:00.508968",
   "kpis": {
-    "ticket_medio": 488.32824427480915,
-    "total_pedidos": 131,
-    "total_vendas": 63971,
+    "ticket_medio": 472.7829457364341,
+    "total_pedidos": 258,
+    "total_vendas": 121978,
     "total_vendedores": 7
   },
   "lojas": [
     {
       "loja": "Loja 4",
-      "total_vendas": 25416
+      "total_vendas": 51771
     },
     {
       "loja": "Loja 1",
-      "total_vendas": 19670
+      "total_vendas": 37961
     },
     {
       "loja": "Loja 2",
-      "total_vendas": 18885
+      "total_vendas": 32246
     }
   ],
   "ok": true,
@@ -31,44 +31,44 @@
   "serie_diaria": [
     {
       "data": "2026-12-22",
-      "total_vendas": 63971
+      "total_vendas": 121978
     }
   ],
   "tipo": "vendas",
   "top_vendedores": [
     {
-      "pedidos": 19,
-      "total_vendas": 20715,
-      "vendedor": "Juan"
-    },
-    {
-      "pedidos": 26,
-      "total_vendas": 14306,
-      "vendedor": "Adriano"
-    },
-    {
-      "pedidos": 28,
-      "total_vendas": 9150,
+      "pedidos": 57,
+      "total_vendas": 38279,
       "vendedor": "Lucas"
     },
     {
-      "pedidos": 26,
-      "total_vendas": 8886,
-      "vendedor": "Guilherme"
+      "pedidos": 29,
+      "total_vendas": 23751,
+      "vendedor": "Juan"
     },
     {
-      "pedidos": 10,
-      "total_vendas": 7821,
-      "vendedor": "Gabriel"
+      "pedidos": 54,
+      "total_vendas": 20801,
+      "vendedor": "Adriano"
     },
     {
-      "pedidos": 17,
-      "total_vendas": 2387,
+      "pedidos": 30,
+      "total_vendas": 12457,
       "vendedor": "Rafael"
     },
     {
-      "pedidos": 10,
-      "total_vendas": 706,
+      "pedidos": 41,
+      "total_vendas": 12192,
+      "vendedor": "Guilherme"
+    },
+    {
+      "pedidos": 24,
+      "total_vendas": 10788,
+      "vendedor": "Gabriel"
+    },
+    {
+      "pedidos": 29,
+      "total_vendas": 3710,
       "vendedor": "Riley"
     }
   ]
