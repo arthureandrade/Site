@@ -2,11 +2,11 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 3760549
+      "saldo": 3679461
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 247483
+      "saldo": 247046
     },
     {
       "faixa": "31–60 dias",
@@ -21,13 +21,13 @@
       "saldo": 1339
     }
   ],
-  "generated_at": "2026-12-23T12:42:50.869950",
+  "generated_at": "2026-12-23T17:38:42.024047",
   "kpis": {
-    "a_vencer_7d": 469475,
-    "juros_pagos": 86655,
-    "total_aberto": 4146429,
-    "total_pago_periodo": 6844404,
-    "total_vencido": 385880
+    "a_vencer_7d": 387057,
+    "juros_pagos": 86865,
+    "total_aberto": 4064904,
+    "total_pago_periodo": 7101890,
+    "total_vencido": 385443
   },
   "ok": true,
   "periodo_pagamentos": {
@@ -109,14 +109,14 @@
   "tipo": "contas-pagar",
   "top_fornecedores": [
     {
-      "fornecedor": "AMAZON ACO INDUSTRIA E COMERCIO LTDA.",
-      "titulos": 12,
-      "total_aberto": 803220
-    },
-    {
       "fornecedor": "ACO CEARENSE INDUSTRIAL LTDA EM RECUPERACAO JUDICIAL",
       "titulos": 28,
       "total_aberto": 758037
+    },
+    {
+      "fornecedor": "AMAZON ACO INDUSTRIA E COMERCIO LTDA.",
+      "titulos": 11,
+      "total_aberto": 725397
     },
     {
       "fornecedor": "STEEL BR AMAZONIA FABRICACAO DE PRODUTOS TREFILADOS DE METAL LTDA",
