@@ -6,7 +6,7 @@
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 333397
+      "saldo": 247483
     },
     {
       "faixa": "31–60 dias",
@@ -21,13 +21,13 @@
       "saldo": 1339
     }
   ],
-  "generated_at": "2026-12-23T05:12:31.903226",
+  "generated_at": "2026-12-23T12:42:50.869950",
   "kpis": {
     "a_vencer_7d": 469475,
     "juros_pagos": 86655,
-    "total_aberto": 4232343,
-    "total_pago_periodo": 6586662,
-    "total_vencido": 471794
+    "total_aberto": 4146429,
+    "total_pago_periodo": 6844404,
+    "total_vencido": 385880
   },
   "ok": true,
   "periodo_pagamentos": {
@@ -110,8 +110,8 @@
   "top_fornecedores": [
     {
       "fornecedor": "AMAZON ACO INDUSTRIA E COMERCIO LTDA.",
-      "titulos": 14,
-      "total_aberto": 882180
+      "titulos": 12,
+      "total_aberto": 803220
     },
     {
       "fornecedor": "ACO CEARENSE INDUSTRIAL LTDA EM RECUPERACAO JUDICIAL",
