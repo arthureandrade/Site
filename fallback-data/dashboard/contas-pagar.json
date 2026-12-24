@@ -2,11 +2,11 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 3582527
+      "saldo": 3579029
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 343700
+      "saldo": 342400
     },
     {
       "faixa": "31–60 dias",
@@ -21,13 +21,13 @@
       "saldo": 1339
     }
   ],
-  "generated_at": "2026-12-24T04:39:58.879961",
+  "generated_at": "2026-12-24T11:57:21.972280",
   "kpis": {
-    "a_vencer_7d": 355093,
-    "juros_pagos": 86865,
-    "total_aberto": 4064624,
-    "total_pago_periodo": 6314301,
-    "total_vencido": 482097
+    "a_vencer_7d": 351595,
+    "juros_pagos": 157929,
+    "total_aberto": 4059826,
+    "total_pago_periodo": 6644413,
+    "total_vencido": 480797
   },
   "ok": true,
   "periodo_pagamentos": {
@@ -130,8 +130,8 @@
     },
     {
       "fornecedor": "MAGGI ADMINISTRADORA DE CONSORCIOS LTDA",
-      "titulos": 52,
-      "total_aberto": 181896
+      "titulos": 51,
+      "total_aberto": 178398
     },
     {
       "fornecedor": "SIDERÚRGICA NORTE BRASIL S.A.",
