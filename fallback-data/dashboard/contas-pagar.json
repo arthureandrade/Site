@@ -2,7 +2,7 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 3579029
+      "saldo": 3570114
     },
     {
       "faixa": "1–30 dias",
@@ -21,12 +21,12 @@
       "saldo": 1339
     }
   ],
-  "generated_at": "2026-12-24T11:57:21.972280",
+  "generated_at": "2026-12-24T17:14:14.184783",
   "kpis": {
-    "a_vencer_7d": 351595,
+    "a_vencer_7d": 333225,
     "juros_pagos": 157929,
-    "total_aberto": 4059826,
-    "total_pago_periodo": 6644413,
+    "total_aberto": 4050911,
+    "total_pago_periodo": 6706699,
     "total_vencido": 480797
   },
   "ok": true,
@@ -149,14 +149,14 @@
       "total_aberto": 121896
     },
     {
-      "fornecedor": "ARCELORMITTAL BRASIL S.A.",
-      "titulos": 17,
-      "total_aberto": 91444
-    },
-    {
       "fornecedor": "METALURGICA RAMASSOL LTDA",
       "titulos": 7,
       "total_aberto": 83305
+    },
+    {
+      "fornecedor": "ARCELORMITTAL BRASIL S.A.",
+      "titulos": 16,
+      "total_aberto": 80445
     }
   ]
 }

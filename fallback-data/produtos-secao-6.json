@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T15:57:17.352Z",
+  "generated_at": "2026-12-24T21:14:10.767Z",
   "source_api": "https://vendas.galpaodoaco.com/api",
-  "source_total": 7601,
-  "total": 468,
+  "source_total": 7602,
+  "total": 469,
   "produtos": [
     {
       "descricao": "",
@@ -1056,7 +1056,7 @@
     },
     {
       "descricao": "",
-      "estoque": 1101,
+      "estoque": 1100,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/135.jpg?v=1774720543436294300",
       "grupo": 87,
       "id": 135,
@@ -1176,7 +1176,7 @@
     },
     {
       "descricao": "",
-      "estoque": 4777,
+      "estoque": 4768,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/117.jpg?v=1774720449191687200",
       "grupo": 6,
       "id": 117,
@@ -1191,7 +1191,7 @@
     },
     {
       "descricao": "",
-      "estoque": 2137,
+      "estoque": 2136,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/245.jpg?v=1774720943277696100",
       "grupo": 6,
       "id": 245,
@@ -1221,7 +1221,7 @@
     },
     {
       "descricao": "",
-      "estoque": 1215,
+      "estoque": 1214,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/44.jpg?v=1774720158789630000",
       "grupo": 15,
       "id": 44,
@@ -1251,7 +1251,7 @@
     },
     {
       "descricao": "",
-      "estoque": 2146,
+      "estoque": 2140,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/43.jpg?v=1774720154504164500",
       "grupo": 15,
       "id": 43,
@@ -2556,7 +2556,7 @@
     },
     {
       "descricao": "",
-      "estoque": 103,
+      "estoque": 101,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/37.jpg?v=1774720124895174100",
       "grupo": 20,
       "id": 37,
@@ -3141,6 +3141,21 @@
     },
     {
       "descricao": "",
+      "estoque": 40,
+      "foto_url": null,
+      "grupo": 65,
+      "id": 14836,
+      "marca": "GERAL",
+      "nome": "GUIA P/ PORTA ENROLAR - PERFIL U 50X30X50 3M",
+      "preco": 0,
+      "secao": 6,
+      "subgrupo": 9999,
+      "unidade": "UN",
+      "fallback_foto_url": null,
+      "fallback_foto_version": null
+    },
+    {
+      "descricao": "",
       "estoque": 48,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/1976.jpg?v=1774726680034478200",
       "grupo": 86,
@@ -3276,7 +3291,7 @@
     },
     {
       "descricao": "",
-      "estoque": 14,
+      "estoque": 11,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/2608.jpg?v=1774728284020343300",
       "grupo": 60,
       "id": 2608,
@@ -3321,7 +3336,7 @@
     },
     {
       "descricao": "",
-      "estoque": 18,
+      "estoque": 16,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/4328.jpg?v=1774734013563417400",
       "grupo": 60,
       "id": 4328,
@@ -3411,7 +3426,7 @@
     },
     {
       "descricao": "",
-      "estoque": 1909,
+      "estoque": 1903,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/12.jpg?v=1774720012088098800",
       "grupo": 60,
       "id": 12,
@@ -3456,7 +3471,7 @@
     },
     {
       "descricao": "",
-      "estoque": 118,
+      "estoque": 117,
       "foto_url": null,
       "grupo": 60,
       "id": 14,
@@ -3501,7 +3516,7 @@
     },
     {
       "descricao": "",
-      "estoque": 1441,
+      "estoque": 1438,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/1296.jpg?v=1774724620819598600",
       "grupo": 60,
       "id": 1296,
@@ -3546,7 +3561,7 @@
     },
     {
       "descricao": "",
-      "estoque": 135,
+      "estoque": 134,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/266.jpg?v=1774721037477884300",
       "grupo": 60,
       "id": 266,
@@ -3756,7 +3771,7 @@
     },
     {
       "descricao": "",
-      "estoque": 214,
+      "estoque": 212,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/230.jpg?v=1774720897865816000",
       "grupo": 60,
       "id": 230,
@@ -4026,7 +4041,7 @@
     },
     {
       "descricao": "",
-      "estoque": 106,
+      "estoque": 105,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/265.jpg?v=1774720993016478500",
       "grupo": 60,
       "id": 265,
@@ -4266,7 +4281,7 @@
     },
     {
       "descricao": "",
-      "estoque": 63,
+      "estoque": 33,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/10271.jpg?v=1774739810739283900",
       "grupo": 60,
       "id": 10271,
@@ -4851,7 +4866,7 @@
     },
     {
       "descricao": "",
-      "estoque": 414,
+      "estoque": 386,
       "foto_url": null,
       "grupo": 65,
       "id": 4,
@@ -5826,7 +5841,7 @@
     },
     {
       "descricao": "",
-      "estoque": 357,
+      "estoque": 355,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/11192.jpg?v=1774742339130285200",
       "grupo": 87,
       "id": 11192,
@@ -5991,7 +6006,7 @@
     },
     {
       "descricao": "",
-      "estoque": 419,
+      "estoque": 417,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/186.jpg?v=1789508303481000000",
       "grupo": 85,
       "id": 186,
@@ -6201,7 +6216,7 @@
     },
     {
       "descricao": "",
-      "estoque": 359,
+      "estoque": 358,
       "foto_url": "http://vendas.galpaodoaco.com/api/fotos/346.jpg?v=1789508304632000000",
       "grupo": 85,
       "id": 346,
