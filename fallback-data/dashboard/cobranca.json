@@ -2,19 +2,19 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 442090.05
+      "saldo": 448600.14
     },
     {
       "faixa": "91–180 dias",
       "saldo": 213589.24
     },
     {
-      "faixa": "1–30 dias",
-      "saldo": 205878.59
-    },
-    {
       "faixa": "31–60 dias",
       "saldo": 192098.56999999998
+    },
+    {
+      "faixa": "1–30 dias",
+      "saldo": 182444.54
     },
     {
       "faixa": "180+ dias",
@@ -25,12 +25,12 @@
       "saldo": 7125.139999999999
     }
   ],
-  "generated_at": "2026-12-28T00:28:45.047403",
+  "generated_at": "2026-12-28T09:37:47.223779",
   "kpis": {
-    "clientes_atraso": 70,
-    "total_aberto": 1197654.44,
-    "total_atraso": 755564.3899999999,
-    "total_vencer": 442090.05
+    "clientes_atraso": 67,
+    "total_aberto": 1180730.48,
+    "total_atraso": 732130.34,
+    "total_vencer": 448600.14
   },
   "ok": true,
   "proximos_vencimentos": [
@@ -122,8 +122,8 @@
     {
       "cliente": "E D S CONSTRUCOES E IMOBILIARIA LTDA",
       "maior_atraso": 44,
-      "titulos": 4,
-      "total_atraso": 87739.68
+      "titulos": 1,
+      "total_atraso": 79471.62
     },
     {
       "cliente": "FABIO RAIOL FEITOSA",
