@@ -2,7 +2,7 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 3498412
+      "saldo": 3503824
     },
     {
       "faixa": "1–30 dias",
@@ -21,12 +21,12 @@
       "saldo": 1339
     }
   ],
-  "generated_at": "2026-12-28T09:37:50.790167",
+  "generated_at": "2026-12-28T19:31:32.163367",
   "kpis": {
-    "a_vencer_7d": 502753,
+    "a_vencer_7d": 504332,
     "juros_pagos": 86850,
-    "total_aberto": 4050911,
-    "total_pago_periodo": 5742854,
+    "total_aberto": 4056323,
+    "total_pago_periodo": 5743304,
     "total_vencido": 552499
   },
   "ok": true,

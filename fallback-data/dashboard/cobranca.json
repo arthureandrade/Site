@@ -2,7 +2,7 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 448600.14
+      "saldo": 455854.64
     },
     {
       "faixa": "91–180 dias",
@@ -14,7 +14,7 @@
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 182444.54
+      "saldo": 179174.54
     },
     {
       "faixa": "180+ dias",
@@ -25,12 +25,12 @@
       "saldo": 7125.139999999999
     }
   ],
-  "generated_at": "2026-12-28T09:37:47.223779",
+  "generated_at": "2026-12-28T19:31:28.811616",
   "kpis": {
-    "clientes_atraso": 67,
-    "total_aberto": 1180730.48,
-    "total_atraso": 732130.34,
-    "total_vencer": 448600.14
+    "clientes_atraso": 64,
+    "total_aberto": 1184714.98,
+    "total_atraso": 728860.3400000001,
+    "total_vencer": 455854.64
   },
   "ok": true,
   "proximos_vencimentos": [
@@ -77,13 +77,6 @@
       "vencimento": "2026-12-25T00:00:00"
     },
     {
-      "cliente": "L. DA SILVA GUIMARAES - ME",
-      "dias_atraso": -2,
-      "loja": "Loja 1",
-      "saldo": 257,
-      "vencimento": "2026-12-30T00:00:00"
-    },
-    {
       "cliente": "RORAIMA ELETRICA COMERCIO DE MATERIAL DE CONTRUCAO",
       "dias_atraso": -2,
       "loja": "Loja 1",
@@ -102,6 +95,13 @@
       "dias_atraso": -3,
       "loja": "Loja 2",
       "saldo": 1395,
+      "vencimento": "2026-12-31T00:00:00"
+    },
+    {
+      "cliente": "MIGUEL (SILOALDO)",
+      "dias_atraso": -3,
+      "loja": "Loja 2",
+      "saldo": 1359,
       "vencimento": "2026-12-31T00:00:00"
     }
   ],
