@@ -2,11 +2,11 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 3438855
+      "saldo": 3438932
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 471149
+      "saldo": 207909
     },
     {
       "faixa": "31–60 dias",
@@ -21,13 +21,13 @@
       "saldo": 16053
     }
   ],
-  "generated_at": "2026-12-29T09:22:51.449831",
+  "generated_at": "2026-12-29T16:55:05.810205",
   "kpis": {
-    "a_vencer_7d": 544471,
+    "a_vencer_7d": 544548,
     "juros_pagos": 86850,
-    "total_aberto": 4056323,
-    "total_pago_periodo": 5743304,
-    "total_vencido": 617468
+    "total_aberto": 3793160,
+    "total_pago_periodo": 6335613,
+    "total_vencido": 354228
   },
   "ok": true,
   "periodo_pagamentos": {
@@ -115,8 +115,8 @@
     },
     {
       "fornecedor": "AMAZON ACO INDUSTRIA E COMERCIO LTDA.",
-      "titulos": 11,
-      "total_aberto": 725397
+      "titulos": 10,
+      "total_aberto": 672729
     },
     {
       "fornecedor": "STEEL BR AMAZONIA FABRICACAO DE PRODUTOS TREFILADOS DE METAL LTDA",
@@ -125,8 +125,8 @@
     },
     {
       "fornecedor": "CIPALAM IND. COM. DE LAMINADOS LTDA",
-      "titulos": 12,
-      "total_aberto": 316612
+      "titulos": 11,
+      "total_aberto": 279858
     },
     {
       "fornecedor": "MAGGI ADMINISTRADORA DE CONSORCIOS LTDA",
@@ -139,14 +139,9 @@
       "total_aberto": 150407
     },
     {
-      "fornecedor": "G.A. GESTAO EMPRESARIAL LTDA",
-      "titulos": 1,
-      "total_aberto": 131700
-    },
-    {
       "fornecedor": "CIPALAM INDUSTRIA E COMERCIO DE LAMINADOS LTDA",
-      "titulos": 8,
-      "total_aberto": 121896
+      "titulos": 7,
+      "total_aberto": 104582
     },
     {
       "fornecedor": "METALURGICA RAMASSOL LTDA",
@@ -157,6 +152,11 @@
       "fornecedor": "ARCELORMITTAL BRASIL S.A.",
       "titulos": 16,
       "total_aberto": 80445
+    },
+    {
+      "fornecedor": "GERDAU ACOS LONGOS SA",
+      "titulos": 12,
+      "total_aberto": 64552
     }
   ]
 }
