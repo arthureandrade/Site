@@ -2,11 +2,11 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 3374922
+      "saldo": 3905992
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 274667
+      "saldo": 159001
     },
     {
       "faixa": "31–60 dias",
@@ -21,13 +21,13 @@
       "saldo": 16053
     }
   ],
-  "generated_at": "2026-12-30T12:38:56.045179",
+  "generated_at": "2026-12-30T18:30:41.418917",
   "kpis": {
-    "a_vencer_7d": 557446,
-    "juros_pagos": 86850,
-    "total_aberto": 3795908,
-    "total_pago_periodo": 6335613,
-    "total_vencido": 420986
+    "a_vencer_7d": 506174,
+    "juros_pagos": 101922,
+    "total_aberto": 4211312,
+    "total_pago_periodo": 6965218,
+    "total_vencido": 305320
   },
   "ok": true,
   "periodo_pagamentos": {
@@ -110,8 +110,8 @@
   "top_fornecedores": [
     {
       "fornecedor": "ACO CEARENSE INDUSTRIAL LTDA EM RECUPERACAO JUDICIAL",
-      "titulos": 28,
-      "total_aberto": 758037
+      "titulos": 46,
+      "total_aberto": 1229317
     },
     {
       "fornecedor": "AMAZON ACO INDUSTRIA E COMERCIO LTDA.",
@@ -125,8 +125,8 @@
     },
     {
       "fornecedor": "CIPALAM IND. COM. DE LAMINADOS LTDA",
-      "titulos": 11,
-      "total_aberto": 279858
+      "titulos": 10,
+      "total_aberto": 235740
     },
     {
       "fornecedor": "MAGGI ADMINISTRADORA DE CONSORCIOS LTDA",
@@ -139,24 +139,24 @@
       "total_aberto": 150407
     },
     {
+      "fornecedor": "GSP INDUSTRIA METALURGICA LTDA",
+      "titulos": 2,
+      "total_aberto": 111062
+    },
+    {
       "fornecedor": "CIPALAM INDUSTRIA E COMERCIO DE LAMINADOS LTDA",
-      "titulos": 7,
-      "total_aberto": 104582
-    },
-    {
-      "fornecedor": "METALURGICA RAMASSOL LTDA",
-      "titulos": 7,
-      "total_aberto": 83305
-    },
-    {
-      "fornecedor": "ARCELORMITTAL BRASIL S.A.",
-      "titulos": 16,
-      "total_aberto": 80445
+      "titulos": 6,
+      "total_aberto": 92860
     },
     {
       "fornecedor": "GERDAU ACOS LONGOS SA",
       "titulos": 12,
       "total_aberto": 64552
+    },
+    {
+      "fornecedor": "CAPO ACESSORIOS LTDA",
+      "titulos": 4,
+      "total_aberto": 60534
     }
   ]
 }

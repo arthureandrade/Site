@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-30T12:38:50.164333",
+  "generated_at": "2026-12-30T18:30:38.764015",
   "kpis": {
-    "ticket_medio": 521.6517857142857,
-    "total_pedidos": 112,
-    "total_vendas": 58425,
+    "ticket_medio": 475.3407079646018,
+    "total_pedidos": 226,
+    "total_vendas": 107427,
     "total_vendedores": 7
   },
   "lojas": [
     {
-      "loja": "Loja 2",
-      "total_vendas": 32823
+      "loja": "Loja 1",
+      "total_vendas": 45307
     },
     {
-      "loja": "Loja 1",
-      "total_vendas": 18593
+      "loja": "Loja 2",
+      "total_vendas": 44587
     },
     {
       "loja": "Loja 4",
-      "total_vendas": 7009
+      "total_vendas": 17533
     }
   ],
   "ok": true,
@@ -31,44 +31,44 @@
   "serie_diaria": [
     {
       "data": "2026-12-30",
-      "total_vendas": 58425
+      "total_vendas": 107427
     }
   ],
   "tipo": "vendas",
   "top_vendedores": [
     {
-      "pedidos": 27,
-      "total_vendas": 25206,
-      "vendedor": "Adriano"
-    },
-    {
-      "pedidos": 19,
-      "total_vendas": 12207,
-      "vendedor": "Juan"
-    },
-    {
-      "pedidos": 20,
-      "total_vendas": 9867,
+      "pedidos": 50,
+      "total_vendas": 27691,
       "vendedor": "Guilherme"
     },
     {
-      "pedidos": 18,
-      "total_vendas": 7785,
+      "pedidos": 35,
+      "total_vendas": 26929,
+      "vendedor": "Adriano"
+    },
+    {
+      "pedidos": 35,
+      "total_vendas": 18896,
+      "vendedor": "Juan"
+    },
+    {
+      "pedidos": 39,
+      "total_vendas": 14488,
       "vendedor": "Lucas"
     },
     {
-      "pedidos": 14,
-      "total_vendas": 1340,
-      "vendedor": "Rafael"
-    },
-    {
-      "pedidos": 11,
-      "total_vendas": 1260,
+      "pedidos": 28,
+      "total_vendas": 8365,
       "vendedor": "Riley"
     },
     {
-      "pedidos": 6,
-      "total_vendas": 760,
+      "pedidos": 30,
+      "total_vendas": 6960,
+      "vendedor": "Rafael"
+    },
+    {
+      "pedidos": 18,
+      "total_vendas": 4098,
       "vendedor": "Gabriel"
     }
   ]
