@@ -2,7 +2,7 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 432060.23
+      "saldo": 431594.71
     },
     {
       "faixa": "31–60 dias",
@@ -14,7 +14,7 @@
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 171820.54
+      "saldo": 166179.39
     },
     {
       "faixa": "180+ dias",
@@ -25,12 +25,12 @@
       "saldo": 9063.77
     }
   ],
-  "generated_at": "2026-12-31T06:37:18.848311",
+  "generated_at": "2026-12-31T14:13:33.746806",
   "kpis": {
-    "clientes_atraso": 65,
-    "total_aberto": 1184018.9000000001,
-    "total_atraso": 751958.6699999999,
-    "total_vencer": 432060.23
+    "clientes_atraso": 61,
+    "total_aberto": 1177912.23,
+    "total_atraso": 746317.52,
+    "total_vencer": 431594.7100000001
   },
   "ok": true,
   "proximos_vencimentos": [
@@ -109,8 +109,8 @@
     {
       "cliente": "CAPITAL CONSTRUCAO, INDUSTRIA, SERVICOS E COMERCIO LTDA",
       "maior_atraso": 177,
-      "titulos": 6,
-      "total_atraso": 88797.28
+      "titulos": 5,
+      "total_atraso": 86753.95
     },
     {
       "cliente": "E D S CONSTRUCOES E IMOBILIARIA LTDA",
