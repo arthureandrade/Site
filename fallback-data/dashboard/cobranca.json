@@ -2,104 +2,104 @@
   "faixas": [
     {
       "faixa": "A Vencer",
-      "saldo": 416304.59
+      "saldo": 412524.59
     },
     {
       "faixa": "31–60 dias",
-      "saldo": 218294.25999999998
+      "saldo": 218378.01
     },
     {
       "faixa": "91–180 dias",
-      "saldo": 215714.6
+      "saldo": 215895.93
     },
     {
       "faixa": "1–30 dias",
-      "saldo": 179844.22
+      "saldo": 183799.8
     },
     {
       "faixa": "180+ dias",
-      "saldo": 137101.6
+      "saldo": 137158.79
     },
     {
       "faixa": "61–90 dias",
-      "saldo": 9362.39
+      "saldo": 9374.79
     }
   ],
-  "generated_at": "2027-01-01T21:39:17.857215",
+  "generated_at": "2027-01-02T04:31:38.361549",
   "kpis": {
     "clientes_atraso": 60,
-    "total_aberto": 1176621.6600000001,
-    "total_atraso": 760317.0700000001,
-    "total_vencer": 416304.58999999997
+    "total_aberto": 1177131.91,
+    "total_atraso": 764607.32,
+    "total_vencer": 412524.59
   },
   "ok": true,
   "proximos_vencimentos": [
     {
       "cliente": "RORAIMA ELETRICA COMERCIO DE MATERIAL DE CONTRUCAO",
-      "dias_atraso": 2,
+      "dias_atraso": 3,
       "loja": "Loja 1",
-      "saldo": 3406.8,
+      "saldo": 3410.2,
       "vencimento": "2026-12-30T00:00:00"
     },
     {
       "cliente": "RORAIMA ELETRICA COMERCIO DE MATERIAL DE CONTRUCAO",
-      "dias_atraso": 2,
+      "dias_atraso": 3,
       "loja": "Loja 4",
-      "saldo": 1269.18,
+      "saldo": 1270.45,
       "vencimento": "2026-12-30T00:00:00"
     },
     {
       "cliente": "MIGUEL (SILOALDO)",
-      "dias_atraso": 1,
+      "dias_atraso": 2,
       "loja": "Loja 4",
-      "saldo": 10016,
+      "saldo": 10036.03,
       "vencimento": "2026-12-31T00:00:00"
     },
     {
       "cliente": "MIGUEL (SILOALDO)",
-      "dias_atraso": 1,
+      "dias_atraso": 2,
       "loja": "Loja 2",
-      "saldo": 1395,
+      "saldo": 1397.79,
       "vencimento": "2026-12-31T00:00:00"
     },
     {
       "cliente": "MIGUEL (SILOALDO)",
-      "dias_atraso": 1,
+      "dias_atraso": 2,
       "loja": "Loja 2",
-      "saldo": 1359,
+      "saldo": 1361.72,
       "vencimento": "2026-12-31T00:00:00"
     },
     {
       "cliente": "FRANCISCO  ALEXANDRE  MIRANDA EUFRASAIO",
-      "dias_atraso": 0,
+      "dias_atraso": 1,
       "loja": "Loja 2",
       "saldo": 3065,
       "vencimento": "2027-01-01T00:00:00"
     },
     {
       "cliente": "FRANCISCO  ALEXANDRE  MIRANDA EUFRASAIO",
-      "dias_atraso": 0,
+      "dias_atraso": 1,
       "loja": "Loja 2",
       "saldo": 715,
       "vencimento": "2027-01-01T00:00:00"
     },
     {
       "cliente": "MIGUEL (SILOALDO)",
-      "dias_atraso": -2,
+      "dias_atraso": -1,
       "loja": "Loja 2",
       "saldo": 590,
       "vencimento": "2027-01-03T00:00:00"
     },
     {
       "cliente": "RORAIMA ELETRICA COMERCIO DE MATERIAL DE CONTRUCAO",
-      "dias_atraso": -3,
+      "dias_atraso": -2,
       "loja": "Loja 1",
       "saldo": 612.5,
       "vencimento": "2027-01-04T00:00:00"
     },
     {
       "cliente": "DOMINGO JOSE VILLA NUEVA LARA",
-      "dias_atraso": -5,
+      "dias_atraso": -4,
       "loja": "Loja 1",
       "saldo": 153,
       "vencimento": "2027-01-06T00:00:00"
@@ -109,63 +109,63 @@
   "top_clientes": [
     {
       "cliente": "CONSTRUTORA PORTO S.A.",
-      "maior_atraso": 54,
+      "maior_atraso": 55,
       "titulos": 26,
-      "total_atraso": 219200.23
+      "total_atraso": 219271.13
     },
     {
       "cliente": "CAPITAL CONSTRUCAO, INDUSTRIA, SERVICOS E COMERCIO LTDA",
-      "maior_atraso": 178,
+      "maior_atraso": 179,
       "titulos": 5,
-      "total_atraso": 86844.71
+      "total_atraso": 86935.49
     },
     {
       "cliente": "E D S CONSTRUCOES E IMOBILIARIA LTDA",
-      "maior_atraso": 48,
+      "maior_atraso": 49,
       "titulos": 1,
-      "total_atraso": 79573.93
+      "total_atraso": 79599.51
     },
     {
       "cliente": "FABIO RAIOL FEITOSA",
-      "maior_atraso": 127,
+      "maior_atraso": 128,
       "titulos": 5,
-      "total_atraso": 52407.32
+      "total_atraso": 52455.51
     },
     {
       "cliente": "M C A CONSTRUTORA EIRELLI",
-      "maior_atraso": 665,
+      "maior_atraso": 666,
       "titulos": 7,
-      "total_atraso": 39835.08
+      "total_atraso": 39836.33
     },
     {
       "cliente": "JOSE ALVES DE MORAIS",
-      "maior_atraso": 216,
+      "maior_atraso": 217,
       "titulos": 6,
-      "total_atraso": 36701.6
+      "total_atraso": 36734.35
     },
     {
       "cliente": "MIGUEL (SILOALDO)",
-      "maior_atraso": 69,
+      "maior_atraso": 70,
       "titulos": 20,
-      "total_atraso": 34941.7
+      "total_atraso": 34988.67
     },
     {
       "cliente": "FABIANO CANTAL DE SOUZA",
-      "maior_atraso": 947,
+      "maior_atraso": 948,
       "titulos": 16,
-      "total_atraso": 23644.75
+      "total_atraso": 23657.059999999998
     },
     {
       "cliente": "MARLENE CAMARGO BROTAS DE CARVALHO",
-      "maior_atraso": 135,
+      "maior_atraso": 136,
       "titulos": 25,
-      "total_atraso": 22986.79
+      "total_atraso": 23007.32
     },
     {
       "cliente": "PERSONAL CONFECÇÕES RR LTDA",
-      "maior_atraso": 320,
+      "maior_atraso": 321,
       "titulos": 5,
-      "total_atraso": 19952.120000000003
+      "total_atraso": 19970.17
     }
   ]
 }
